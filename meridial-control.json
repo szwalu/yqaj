@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-17",
+  "disabled": [],
+  "sources": {
+    "yunting": true,
+    "ximalaya": true
+  },
+  "catalogs": {
+    "cn": "2026-12-13",
+    "intl": "2026-12-16"
+  }
+}
