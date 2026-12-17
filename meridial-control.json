@@ -3,8 +3,8 @@
   "updatedAt": "2026-12-17",
   "disabled": ["cn-9ec6ca9c80"],
   "sources": {
-    "yunting": true,
-    "ximalaya": true
+    "yunting": false,
+    "ximalaya": false
   },
   "catalogs": {
     "cn": "2026-12-13",
