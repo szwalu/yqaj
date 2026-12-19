@@ -87,13 +87,17 @@ img{display:block;max-width:100%}
    radial-gradient(34% 40% at 82% 58%,oklch(88% .06 30/.5),transparent 70%),
    radial-gradient(40% 36% at 50% 88%,oklch(90% .05 250/.55),transparent 72%)}
 .hero .wrap{position:relative;z-index:1}
-.kicker{display:inline-flex;align-items:flex-start;gap:14px;font-size:17px;font-weight:500;letter-spacing:.04em;color:var(--ink-2);margin-bottom:28px}
+.kicker{position:relative;display:inline-flex;align-items:flex-start;gap:14px;font-size:17px;font-weight:500;letter-spacing:.04em;color:var(--ink-2);margin-bottom:28px}
 .kicker b{font-weight:500;color:var(--ink-3);margin:0 .8em}
 @media(max-width:560px){.kicker{font-size:15px;gap:10px}.kicker::before,.kicker::after{width:16px}.kicker b{margin:0 .55em}}
+/* i 小人：跳到中间左顾右盼，再从左到右依次留下一个 i（动画由文末脚本驱动） */
 .kicker i{font-style:normal;color:#E36B1F;display:inline-block}
-.kicker.in i{animation:ifly 1.1s cubic-bezier(.2,.85,.25,1.12) both;animation-delay:calc(.55s + var(--n)*.2s)}
-@keyframes ifly{0%{opacity:0;transform:translate(var(--x),var(--y)) rotate(var(--r)) scale(2.2)}25%{opacity:1}100%{opacity:1;transform:none}}
-@media (prefers-reduced-motion:reduce){.kicker.in i{animation:none}}
+body:not(.no-js) .kicker i{opacity:0} /* 先藏起，等小人落到该位置时再冒出来；无 JS 时直接显示 */
+.i-actor{position:absolute;left:0;top:0;width:34px;height:54px;opacity:0;pointer-events:none;transform-origin:50% 100%}
+.i-actor svg{display:block}
+.i-shadow{position:absolute;left:0;top:0;width:36px;height:9px;border-radius:50%;background:radial-gradient(ellipse at center,oklch(30% .04 50/.35),transparent 70%);opacity:0;pointer-events:none}
+.no-js .i-actor,.no-js .i-shadow{display:none}
+@media (prefers-reduced-motion:reduce){body:not(.no-js) .kicker i{opacity:1}.i-actor,.i-shadow{display:none}}
 .kicker::before,.kicker::after{content:"";width:28px;height:1px;background:var(--ink-3);opacity:.6;margin-top:.8em}
 .ks{display:flex;align-items:flex-start}
 .syl{display:flex;flex-direction:column;align-items:center;line-height:1.5}
@@ -322,7 +326,7 @@ a.store:hover{transform:translateY(-3px);box-shadow:0 18px 30px -18px oklch(25% 
 <!-- ============ Hero ============ -->
 <section class="hero">
   <div class="wrap">
-    <p class="kicker rv" aria-label="Yi Qi Ai Ji，一起爱记"><span class="ks"><span class="syl"><span class="py">Y<i style="--n:0;--x:-170px;--y:-70px;--r:-40deg">i</i></span><span class="hz">一</span></span><b>·</b><span class="syl"><span class="py">Q<i style="--n:1;--x:40px;--y:-110px;--r:30deg">i</i></span><span class="hz">起</span></span><b>·</b><span class="syl"><span class="py">A<i style="--n:2;--x:90px;--y:80px;--r:50deg">i</i></span><span class="hz">爱</span></span><b>·</b><span class="syl"><span class="py">J<i style="--n:3;--x:190px;--y:-30px;--r:-60deg">i</i></span><span class="hz">记</span></span></span></p>
+    <p class="kicker rv" aria-label="Yi Qi Ai Ji，一起爱记"><span class="ks"><span class="syl"><span class="py">Y<i>i</i></span><span class="hz">一</span></span><b>·</b><span class="syl"><span class="py">Q<i>i</i></span><span class="hz">起</span></span><b>·</b><span class="syl"><span class="py">A<i>i</i></span><span class="hz">爱</span></span><b>·</b><span class="syl"><span class="py">J<i>i</i></span><span class="hz">记</span></span></span><span class="i-shadow" aria-hidden="true"></span><span class="i-actor" aria-hidden="true"><svg viewBox="0 0 34 54" width="34" height="54"><circle cx="17" cy="9" r="8" fill="#E36B1F"/><g class="i-eyes"><circle cx="14" cy="8.5" r="1.7" fill="#fff"/><circle cx="20" cy="8.5" r="1.7" fill="#fff"/></g><rect x="11" y="21" width="12" height="27" rx="6" fill="#E36B1F"/><ellipse cx="11" cy="50.5" rx="6.5" ry="3.2" fill="#3a2e24"/><ellipse cx="23" cy="50.5" rx="6.5" ry="3.2" fill="#3a2e24"/></svg></span></p>
     <h1 class="rv" style="--d:.08s">把值得记住的，<br>一起<em>记</em>下来。</h1>
     <p class="sub rv" style="--d:.16s">我们做三件认真的小工具：记下生活里的每一天，记住每一个单词，记熟每一首古诗。简单、克制，只把一件事做好。</p>
     <div class="ctas rv" style="--d:.24s">
@@ -398,7 +402,7 @@ a.store:hover{transform:translateY(-3px);box-shadow:0 18px 30px -18px oklch(25% 
         </ul>
         <div class="cta-row rv" style="--d:.24s">
           <a class="btn btn--dark" href="https://itunes.apple.com/app/id6762100023" target="_blank" rel="noopener"><svg class="fill" viewBox="0 0 24 24"><path d="M16.4 12.6c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9-.7 0-1.8-.8-3-.8-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.600-.7 3-.7s1.800.7 3 .7c1.300 0 2.100-1.100 2.800-2.200.9-1.300 1.300-2.500 1.300-2.600 0 0-2.500-1-2.500-3.900zM14.100 5.700c.6-.8 1.100-1.800.9-2.900-.9 0-2 .6-2.700 1.400-.6.700-1.100 1.800-1 2.800 1 .1 2-.5 2.800-1.300z"/></svg>App Store 下载</a>
-          <a class="btn btn--ghost" href="https://gitee.com/jmsp8/jmsp/releases/download/v1.7.0/app-release.apk" rel="noopener"><svg viewBox="0 0 24 24"><path d="M6.500 9a5.500 5.500 0 0111 0z"/><rect x="6.500" y="10" width="11" height="8" rx="1.500"/><path d="M9.500 18v3M14.500 18v3M4 11.500v4.500M20 11.500v4.500M9 4.500L8 3M15 4.500L16 3"/></svg>Android 下载</a>
+          <a class="btn btn--ghost" href="https://gitee.com/jmsp8/jmsp/releases/download/v1.7.5/app-release.apk" rel="noopener"><svg viewBox="0 0 24 24"><path d="M6.500 9a5.500 5.500 0 0111 0z"/><rect x="6.500" y="10" width="11" height="8" rx="1.500"/><path d="M9.500 18v3M14.500 18v3M4 11.500v4.500M20 11.500v4.500M9 4.500L8 3M15 4.500L16 3"/></svg>Android 下载</a>
         </div>
       </div>
 
@@ -544,7 +548,7 @@ a.store:hover{transform:translateY(-3px);box-shadow:0 18px 30px -18px oklch(25% 
     <article class="dl-card rv">
       <div class="dl-head"><span class="appicon"><img src="logo-jimaosuanpi.png" alt=""></span><div><h3>鸡毛蒜皮</h3><p>聊天式日记 · 轻松记账</p></div></div>
       <a class="store" href="https://itunes.apple.com/app/id6762100023" target="_blank" rel="noopener"><span class="si si--ios"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 12.6c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9-.7 0-1.8-.8-3-.8-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.2.9-1.3 1.3-2.5 1.3-2.6 0 0-2.500-1-2.500-3.900zM14.100 5.700c.6-.8 1.100-1.800.9-2.900-.9 0-2 .6-2.700 1.400-.6.700-1.100 1.800-1 2.800 1 .1 2-.5 2.800-1.300z"/></svg></span><span class="st"><b>App Store 下载</b><small>iOS 专属纯净体验</small></span><span class="go go--dark">获取</span></a>
-      <a class="store" href="https://gitee.com/jmsp8/jmsp/releases/download/v1.7.0/app-release.apk" rel="noopener"><span class="si si--and"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 10a6 6 0 0112 0z"/><circle cx="9.500" cy="7.200" r=".9" fill="var(--tile)"/><circle cx="14.500" cy="7.200" r=".9" fill="var(--tile)"/><path d="M8.500 3.300L7.400 1.800M15.500 3.300l1.100-1.500" stroke="currentColor" stroke-width="1.300" stroke-linecap="round" fill="none"/><rect x="6" y="11" width="12" height="7.500" rx="1.600"/><rect x="3" y="11" width="2.200" height="6" rx="1.100"/><rect x="18.800" y="11" width="2.200" height="6" rx="1.100"/><rect x="8.800" y="17" width="2.200" height="5" rx="1.100"/><rect x="13" y="17" width="2.200" height="5" rx="1.100"/></svg></span><span class="st"><b>Android 下载</b><small>官方安装包</small></span><span class="go go--green">下载</span></a>
+      <a class="store" href="https://gitee.com/jmsp8/jmsp/releases/download/v1.7.5/app-release.apk" rel="noopener"><span class="si si--and"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 10a6 6 0 0112 0z"/><circle cx="9.500" cy="7.200" r=".9" fill="var(--tile)"/><circle cx="14.500" cy="7.200" r=".9" fill="var(--tile)"/><path d="M8.500 3.300L7.400 1.800M15.500 3.300l1.100-1.500" stroke="currentColor" stroke-width="1.300" stroke-linecap="round" fill="none"/><rect x="6" y="11" width="12" height="7.500" rx="1.600"/><rect x="3" y="11" width="2.200" height="6" rx="1.100"/><rect x="18.800" y="11" width="2.200" height="6" rx="1.100"/><rect x="8.800" y="17" width="2.200" height="5" rx="1.100"/><rect x="13" y="17" width="2.200" height="5" rx="1.100"/></svg></span><span class="st"><b>Android 下载</b><small>官方安装包</small></span><span class="go go--green">下载</span></a>
     </article>
     <article class="dl-card rv" style="--d:.08s">
       <div class="dl-head"><span class="appicon"><img src="logo-cicibuwang.svg" alt=""></span><div><h3>词词不忘</h3><p>在快忘的时候，再见一面</p></div></div>
@@ -676,6 +680,129 @@ a.store:hover{transform:translateY(-3px);box-shadow:0 18px 30px -18px oklch(25% 
   });
   // 上方应用名：悬停预览不跳转，点击仍然前往对应章节
   start();
+})();
+</script>
+<script>
+/* i 小人动画：跳到中间左顾右盼，再从左到右依次留下一个 i，最后四个 i 一起小跳一下。
+   只用 transform/opacity（合成器动画，不触发重排），无图片/字体/库请求，跑完即止。 */
+(function(){
+  var kicker=document.querySelector('.kicker');
+  if(!kicker)return;
+  var slots=[].slice.call(kicker.querySelectorAll('i'));
+  var actor=kicker.querySelector('.i-actor'), shadow=kicker.querySelector('.i-shadow');
+  var eyes=kicker.querySelector('.i-eyes');
+  function showFinal(){slots.forEach(function(s){s.style.opacity='1'});if(actor)actor.style.display='none';if(shadow)shadow.style.display='none'}
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches;
+  if(reduce||!actor||!actor.animate){showFinal();return}
+  var started=false;
+  function start(){
+    if(started)return;started=true;
+    var kr=kicker.getBoundingClientRect();
+    if(kr.bottom<0||kr.top>window.innerHeight){showFinal();return} /* 不在首屏就不演了 */
+    var W=34,H=54,T=2400,DELAY=250,K=window.innerWidth<=560?.86:1; /* 小屏小人略缩小 */
+    var cx=slots.map(function(s){var r=s.getBoundingClientRect();return r.left+r.width/2-kr.left});
+    var baseY=slots[0].getBoundingClientRect().bottom-kr.top;
+    var mid=kr.width/2;
+    /* 关键帧表：t=时刻(ms) x=中心横坐标 dy=离地高度 sx/sy=压扁拉伸 r=倾斜 o=不透明度 */
+    var steps=[
+      {t:0,   x:mid,   dy:-115,sx:.55,sy:.55,r:-14,o:0, e:'ease-in'},
+      {t:260, x:mid,   dy:0,   sx:1.18,sy:.8, r:0,  o:1, e:'ease-out'},   /* 落到中间，压扁 */
+      {t:380, x:mid,   dy:-14, sx:.94,sy:1.08,r:0,  o:1, e:'ease-in'},    /* 弹起 */
+      {t:490, x:mid,   dy:0,   sx:1,  sy:1,  r:0,  o:1, e:'ease-in-out'}, /* 站稳 */
+      {t:660, x:mid,   dy:0,   sx:1,  sy:1,  r:-10,o:1, e:'ease-in-out'}, /* 左看看 */
+      {t:850, x:mid,   dy:0,   sx:1,  sy:1,  r:10, o:1, e:'ease-in-out'}, /* 右看看 */
+      {t:990, x:mid,   dy:0,   sx:1.12,sy:.86,r:0,  o:1, e:'ease-out'}    /* 蓄力下蹲 */
+    ];
+    var landAt=[];
+    cx.forEach(function(x,i){
+      var t0=990+i*310, from=i===0?mid:cx[i-1];
+      steps.push({t:t0+150,x:(from+x)/2,dy:i===0?-52:-42,sx:.9,sy:1.1,r:i===0?-13:11,o:1,e:'ease-in'}); /* 跳起，拉长 */
+      steps.push({t:t0+310,x:x,dy:0,sx:.82,sy:.6,r:0,o:1,e:'ease-out'});  /* 落地压扁，留下一个 i */
+      landAt.push(t0+310);
+    });
+    steps.push({t:T,x:cx[3],dy:0,sx:.36,sy:.36,r:0,o:0,e:'linear'});      /* 最后一个位置：自己缩小变成 i */
+    function tf(s){return 'translate('+(s.x-W/2)+'px,'+(baseY-H+s.dy)+'px) rotate('+s.r+'deg) scale('+(s.sx*K)+','+(s.sy*K)+')'}
+    actor.animate(steps.map(function(s){return{offset:s.t/T,transform:tf(s),opacity:s.o,easing:s.e}}),
+      {duration:T,delay:DELAY,fill:'both'});
+    shadow.animate(steps.map(function(s){
+        var k=Math.max(.45,1+s.dy/130);
+        return{offset:s.t/T,transform:'translate('+(s.x-18)+'px,'+(baseY-3)+'px) scale('+k+')',
+               opacity:s.o===0?0:.28*k,easing:s.e}}),
+      {duration:T,delay:DELAY,fill:'both'});
+    if(eyes)eyes.animate([
+      {offset:0,transform:'translateX(0)'},{offset:490/T,transform:'translateX(0)'},
+      {offset:660/T,transform:'translateX(-2.4px)'},{offset:850/T,transform:'translateX(2.4px)'},
+      {offset:990/T,transform:'translateX(0)'},{offset:1,transform:'translateX(0)'}],
+      {duration:T,delay:DELAY,fill:'both'});
+    slots.forEach(function(s,i){ /* 小人落到哪，哪个 i 就冒出来 */
+      s.animate([{opacity:0,transform:'translateY(5px) scale(.4)'},
+                 {opacity:1,transform:'translateY(-2px) scale(1.3)',offset:.6},
+                 {opacity:1,transform:'none'}],
+        {duration:280,delay:DELAY+landAt[i]-70,fill:'both',easing:'ease-out'});
+      s.animate([{transform:'none'},{transform:'translateY(-3.5px) scale(1.14)',offset:.45},{transform:'none'}],
+        {duration:320,delay:DELAY+T+60+i*45,fill:'both',easing:'ease-in-out'}); /* 最后四个一起小跳 */
+    });
+    setTimeout(showFinal,DELAY+T+900); /* 兜底：动画结束把最终状态钉死 */
+  }
+  /* 等字体就绪再量 i 的位置，避免字体切换后落点偏移；最多等 500ms */
+  if(document.fonts&&document.fonts.ready){
+    Promise.race([document.fonts.ready,new Promise(function(r){setTimeout(r,500)})]).then(start);
+  }else start();
+})();
+</script>
+<script>
+/* 微信内打开时，App Store / APK 下载链接会被微信拦截、点了没反应。
+   这里只在微信里拦截下载按钮的点击，弹出“去默认浏览器打开”的提示（样式同鸡毛蒜皮官网）。
+   非微信环境直接返回，不建 DOM、不加样式，对加载和原有行为零影响。 */
+(function(){
+  var ua=navigator.userAgent||'';
+  if(!/MicroMessenger/i.test(ua)&&!window.__forceWxTip)return;
+  var openIn='用默认浏览器打开';
+  var overlay=null;
+  function build(){
+    var style=document.createElement('style');
+    style.textContent=
+      '.wx-tip{position:fixed;inset:0;z-index:9999;background:rgba(12,10,8,.84);color:#fff;'+
+      'display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;'+
+      'padding:24px;cursor:pointer;-webkit-tap-highlight-color:transparent}'+
+      '.wx-tip-arrow{position:absolute;top:14px;right:26px;width:64px;height:64px;animation:wx-tip-bob 1.1s ease-in-out infinite}'+
+      '@keyframes wx-tip-bob{0%,100%{transform:translate(0,0)}50%{transform:translate(6px,-6px)}}'+
+      '.wx-tip p{margin:0;font-size:21px;line-height:1.75;font-weight:500;letter-spacing:.02em}'+
+      '.wx-tip small{margin-top:26px;font-size:13.5px;color:rgba(255,255,255,.62)}'+
+      '@media (prefers-reduced-motion:reduce){.wx-tip-arrow{animation:none}}';
+    document.head.appendChild(style);
+    overlay=document.createElement('div');
+    overlay.className='wx-tip';
+    overlay.setAttribute('role','dialog');
+    overlay.setAttribute('aria-modal','true');
+    overlay.setAttribute('aria-label','请在默认浏览器中打开以下载应用');
+    overlay.innerHTML=
+      '<svg class="wx-tip-arrow" viewBox="0 0 64 64" fill="none" aria-hidden="true">'+
+      '<path d="M14 50L50 14M26 12h26v26" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>'+
+      '<p>点击右上角「…」<br>选择「'+openIn+'」<br>以下载应用</p>'+
+      '<small>点任意处关闭</small>';
+    overlay.addEventListener('click',hide);
+    document.body.appendChild(overlay);
+  }
+  function show(){
+    if(!overlay)build();
+    overlay.style.display='flex';
+    document.documentElement.style.overflow='hidden';
+  }
+  function hide(){
+    if(overlay)overlay.style.display='none';
+    document.documentElement.style.overflow='';
+  }
+  document.addEventListener('click',function(e){
+    var a=e.target.closest?e.target.closest('a'):null;
+    if(!a)return;
+    var href=a.getAttribute('href')||'';
+    if(/apps\.apple\.com|itunes\.apple\.com/i.test(href)||/\.apk(\?|$)/i.test(href)){
+      e.preventDefault();
+      show();
+    }
+  },true);
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')hide()});
 })();
 </script>
 </body>
