@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-19",
+ "updatedAt": "2026-12-20",
  "scenes": [
   {
    "id": "cn-national",
@@ -44154,11 +44154,12 @@
   {
    "id": "cn-56298589a2",
    "name": "香港新城电台财经台",
+   "city": "香港",
    "region": "香港",
    "countryCode": "HK",
    "timeZone": "Asia/Hong_Kong",
-   "latitude": 22.3196,
-   "longitude": 114.1809,
+   "latitude": 22.3193,
+   "longitude": 114.1694,
    "tags": [
     "cn",
     "cn-hmt"
@@ -44252,9 +44253,12 @@
   {
    "id": "cn-4bec983f7a",
    "name": "VOA Macau",
+   "city": "澳门",
    "region": "澳门",
    "countryCode": "MO",
    "timeZone": "Asia/Macau",
+   "latitude": 22.1987,
+   "longitude": 113.5439,
    "tags": [
     "cn",
     "cn-hmt"
@@ -44324,9 +44328,12 @@
   {
    "id": "cn-c7b9e7241e",
    "name": "RTHK radio 2",
+   "city": "香港",
    "region": "香港",
    "countryCode": "HK",
    "timeZone": "Asia/Hong_Kong",
+   "latitude": 22.3193,
+   "longitude": 114.1694,
    "tags": [
     "cn",
     "cn-hmt"
@@ -44444,11 +44451,13 @@
   {
    "id": "cn-cf8a71e8d3",
    "name": "Supreme Master TV",
+   "city": "台湾",
+   "cityLevel": "province",
    "region": "台湾",
    "countryCode": "TW",
    "timeZone": "Asia/Taipei",
-   "latitude": 25.2096,
-   "longitude": 121.6286,
+   "latitude": 23.7,
+   "longitude": 121.0,
    "tags": [
     "cn",
     "cn-hmt"
@@ -44494,9 +44503,12 @@
   {
    "id": "cn-8edc8db1ec",
    "name": "良友电台同行频道",
+   "city": "香港",
    "region": "香港",
    "countryCode": "HK",
    "timeZone": "Asia/Hong_Kong",
+   "latitude": 22.3193,
+   "longitude": 114.1694,
    "tags": [
     "cn",
     "cn-hmt"
@@ -44616,14 +44628,16 @@
   {
    "id": "cn-d3476ef16e",
    "name": "广东珠江经济台",
-   "region": "网络电台",
+   "city": "广东",
+   "cityLevel": "province",
+   "region": "广东",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
-   "latitude": 23.1404,
-   "longitude": 113.2471,
+   "latitude": 23.1323,
+   "longitude": 113.2664,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -44738,9 +44752,12 @@
   {
    "id": "cn-036b652706",
    "name": "RTHK Radio 5",
+   "city": "香港",
    "region": "香港",
    "countryCode": "HK",
    "timeZone": "Asia/Hong_Kong",
+   "latitude": 22.3193,
+   "longitude": 114.1694,
    "tags": [
     "cn",
     "cn-hmt"
@@ -44906,9 +44923,12 @@
   {
    "id": "cn-70801f7c81",
    "name": "講台Talkonly",
+   "city": "香港",
    "region": "香港",
    "countryCode": "HK",
    "timeZone": "Asia/Hong_Kong",
+   "latitude": 22.3193,
+   "longitude": 114.1694,
    "tags": [
     "cn",
     "cn-hmt"
@@ -44978,9 +44998,12 @@
   {
    "id": "cn-37e13249eb",
    "name": "香港普通话台",
+   "city": "香港",
    "region": "香港",
    "countryCode": "HK",
    "timeZone": "Asia/Hong_Kong",
+   "latitude": 22.3193,
+   "longitude": 114.1694,
    "tags": [
     "cn",
     "cn-hmt"
@@ -45002,12 +45025,15 @@
   {
    "id": "cn-a41ab5bc4a",
    "name": "东方卫视伴音",
-   "region": "网络电台",
+   "city": "上海",
+   "region": "上海",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 31.2304,
+   "longitude": 121.4737,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -45050,9 +45076,12 @@
   {
    "id": "cn-e25fbef075",
    "name": "Hong Kong Community Radio",
+   "city": "香港",
    "region": "香港",
    "countryCode": "HK",
    "timeZone": "Asia/Hong_Kong",
+   "latitude": 22.3193,
+   "longitude": 114.1694,
    "tags": [
     "cn",
     "cn-hmt"
@@ -45074,9 +45103,12 @@
   {
    "id": "cn-a1f4f80080",
    "name": "香港新城电台采讯台",
+   "city": "香港",
    "region": "香港",
    "countryCode": "HK",
    "timeZone": "Asia/Hong_Kong",
+   "latitude": 22.3193,
+   "longitude": 114.1694,
    "tags": [
     "cn",
     "cn-hmt"
@@ -45172,9 +45204,12 @@
   {
    "id": "cn-c6f0e0017d",
    "name": "良友电台友音乐频道",
+   "city": "香港",
    "region": "香港",
    "countryCode": "HK",
    "timeZone": "Asia/Hong_Kong",
+   "latitude": 22.3193,
+   "longitude": 114.1694,
    "tags": [
     "cn",
     "cn-hmt"
@@ -45244,9 +45279,12 @@
   {
    "id": "cn-775e3e13be",
    "name": "Fing Radio",
+   "city": "香港",
    "region": "香港",
    "countryCode": "HK",
    "timeZone": "Asia/Hong_Kong",
+   "latitude": 22.3193,
+   "longitude": 114.1694,
    "tags": [
     "cn",
     "cn-hmt"
@@ -45316,9 +45354,13 @@
   {
    "id": "cn-35d63487d2",
    "name": "人人廣播電台",
+   "city": "台湾",
+   "cityLevel": "province",
    "region": "台湾",
    "countryCode": "TW",
    "timeZone": "Asia/Taipei",
+   "latitude": 23.7,
+   "longitude": 121.0,
    "tags": [
     "cn",
     "cn-hmt"
@@ -45436,9 +45478,12 @@
   {
    "id": "cn-c08e144918",
    "name": "Bridge Radio - 华语 HITS",
+   "city": "香港",
    "region": "香港",
    "countryCode": "HK",
    "timeZone": "Asia/Hong_Kong",
+   "latitude": 22.3193,
+   "longitude": 114.1694,
    "tags": [
     "cn",
     "cn-hmt"
@@ -45460,9 +45505,12 @@
   {
    "id": "cn-4eed0eea61",
    "name": "悟道法师讲经台",
+   "city": "香港",
    "region": "香港",
    "countryCode": "HK",
    "timeZone": "Asia/Hong_Kong",
+   "latitude": 22.3193,
+   "longitude": 114.1694,
    "tags": [
     "cn",
     "cn-hmt"
@@ -45484,9 +45532,12 @@
   {
    "id": "cn-cc1cf23132",
    "name": "CityFM Macau - 90.5 FM",
+   "city": "澳门",
    "region": "澳门",
    "countryCode": "MO",
    "timeZone": "Asia/Macau",
+   "latitude": 22.1987,
+   "longitude": 113.5439,
    "tags": [
     "cn",
     "cn-hmt"
@@ -45508,12 +45559,15 @@
   {
    "id": "cn-ee5b713bb2",
    "name": "上海纪实频道《文化中国》广播版",
-   "region": "网络电台",
+   "city": "上海",
+   "region": "上海",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 31.2304,
+   "longitude": 121.4737,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -45556,12 +45610,15 @@
   {
    "id": "cn-2dd92343ca",
    "name": "北京BTV新闻伴音",
-   "region": "网络电台",
+   "city": "北京",
+   "region": "北京",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 39.9042,
+   "longitude": 116.4074,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -45580,9 +45637,12 @@
   {
    "id": "cn-9835315a03",
    "name": "101.1 Smooth FM",
+   "city": "澳门",
    "region": "澳门",
    "countryCode": "MO",
    "timeZone": "Asia/Macau",
+   "latitude": 22.1987,
+   "longitude": 113.5439,
    "tags": [
     "cn",
     "cn-hmt"
@@ -45628,9 +45688,12 @@
   {
    "id": "cn-1c1ab90876",
    "name": "Universal Health Radio (粵語)",
+   "city": "香港",
    "region": "香港",
    "countryCode": "HK",
    "timeZone": "Asia/Hong_Kong",
+   "latitude": 22.3193,
+   "longitude": 114.1694,
    "tags": [
     "cn",
     "cn-hmt"
@@ -45652,9 +45715,12 @@
   {
    "id": "cn-9d804272e8",
    "name": "La French Radio Honk-Kong et Macao",
+   "city": "香港",
    "region": "香港",
    "countryCode": "HK",
    "timeZone": "Asia/Hong_Kong",
+   "latitude": 22.3193,
+   "longitude": 114.1694,
    "tags": [
     "cn",
     "cn-hmt"
@@ -45724,9 +45790,13 @@
   {
    "id": "cn-1a3c1ef2e7",
    "name": "1766 網路廣播電台 - 音樂頻道-民俗風 Folk",
+   "city": "台湾",
+   "cityLevel": "province",
    "region": "台湾",
    "countryCode": "TW",
    "timeZone": "Asia/Taipei",
+   "latitude": 23.7,
+   "longitude": 121.0,
    "tags": [
     "cn",
     "cn-hmt"
@@ -45796,9 +45866,12 @@
   {
    "id": "cn-73efe5c58a",
    "name": "radio 1",
+   "city": "香港",
    "region": "香港",
    "countryCode": "HK",
    "timeZone": "Asia/Hong_Kong",
+   "latitude": 22.3193,
+   "longitude": 114.1694,
    "tags": [
     "cn",
     "cn-hmt"
@@ -45892,9 +45965,13 @@
   {
    "id": "cn-7a2e12de65",
    "name": "i like radio",
+   "city": "台湾",
+   "cityLevel": "province",
    "region": "台湾",
    "countryCode": "TW",
    "timeZone": "Asia/Taipei",
+   "latitude": 23.7,
+   "longitude": 121.0,
    "tags": [
     "cn",
     "cn-hmt"
@@ -45916,9 +45993,13 @@
   {
    "id": "cn-65cdc023ce",
    "name": "B&B RADIO 幫幫廣播網",
+   "city": "台湾",
+   "cityLevel": "province",
    "region": "台湾",
    "countryCode": "TW",
    "timeZone": "Asia/Taipei",
+   "latitude": 23.7,
+   "longitude": 121.0,
    "tags": [
     "cn",
     "cn-hmt"
@@ -45940,9 +46021,12 @@
   {
    "id": "cn-5c4a6f18e3",
    "name": "台山電台",
+   "city": "香港",
    "region": "香港",
    "countryCode": "HK",
    "timeZone": "Asia/Hong_Kong",
+   "latitude": 22.3193,
+   "longitude": 114.1694,
    "tags": [
     "cn",
     "cn-hmt"
@@ -46060,9 +46144,12 @@
   {
    "id": "cn-ff4b2e5f7a",
    "name": "网络念佛堂",
+   "city": "香港",
    "region": "香港",
    "countryCode": "HK",
    "timeZone": "Asia/Hong_Kong",
+   "latitude": 22.3193,
+   "longitude": 114.1694,
    "tags": [
     "cn",
     "cn-hmt"
@@ -46108,9 +46195,12 @@
   {
    "id": "cn-017492614c",
    "name": "華語 HITS",
+   "city": "香港",
    "region": "香港",
    "countryCode": "HK",
    "timeZone": "Asia/Hong_Kong",
+   "latitude": 22.3193,
+   "longitude": 114.1694,
    "tags": [
     "cn",
     "cn-hmt"
@@ -46180,12 +46270,15 @@
   {
    "id": "cn-dcd04894e0",
    "name": "北京卫视伴音",
-   "region": "网络电台",
+   "city": "北京",
+   "region": "北京",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 39.9042,
+   "longitude": 116.4074,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -46228,12 +46321,16 @@
   {
    "id": "cn-bb246c8e68",
    "name": "安徽卫视伴音",
-   "region": "网络电台",
+   "city": "安徽",
+   "cityLevel": "province",
+   "region": "安徽",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 31.7338,
+   "longitude": 117.3299,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -46252,9 +46349,12 @@
   {
    "id": "cn-ec29ab89e9",
    "name": "RTP Macau - 97.1 FM",
+   "city": "澳门",
    "region": "澳门",
    "countryCode": "MO",
    "timeZone": "Asia/Macau",
+   "latitude": 22.1987,
+   "longitude": 113.5439,
    "tags": [
     "cn",
     "cn-hmt"
@@ -46422,9 +46522,12 @@
   {
    "id": "cn-e51fd214d0",
    "name": "M80 Radio Macau - 80s",
+   "city": "澳门",
    "region": "澳门",
    "countryCode": "MO",
    "timeZone": "Asia/Macau",
+   "latitude": 22.1987,
+   "longitude": 113.5439,
    "tags": [
     "cn",
     "cn-hmt"
@@ -46518,12 +46621,16 @@
   {
    "id": "cn-093095266e",
    "name": "吉林卫视伴音",
-   "region": "网络电台",
+   "city": "吉林",
+   "cityLevel": "province",
+   "region": "吉林",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 43.897,
+   "longitude": 125.3257,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -46614,9 +46721,12 @@
   {
    "id": "cn-b96ac4647a",
    "name": "RTHK Radio-3",
+   "city": "香港",
    "region": "香港",
    "countryCode": "HK",
    "timeZone": "Asia/Hong_Kong",
+   "latitude": 22.3193,
+   "longitude": 114.1694,
    "tags": [
     "cn",
     "cn-hmt"
@@ -46638,9 +46748,12 @@
   {
    "id": "cn-e9d92dc1df",
    "name": "华藏多元文化台",
+   "city": "香港",
    "region": "香港",
    "countryCode": "HK",
    "timeZone": "Asia/Hong_Kong",
+   "latitude": 22.3193,
+   "longitude": 114.1694,
    "tags": [
     "cn",
     "cn-hmt"
@@ -46758,9 +46871,12 @@
   {
    "id": "cn-a148cab6e6",
    "name": "FM Belowground",
+   "city": "香港",
    "region": "香港",
    "countryCode": "HK",
    "timeZone": "Asia/Hong_Kong",
+   "latitude": 22.3193,
+   "longitude": 114.1694,
    "tags": [
     "cn",
     "cn-hmt"
@@ -46782,9 +46898,12 @@
   {
    "id": "cn-f05b41665a",
    "name": "M80 Radio Macau - Rock",
+   "city": "澳门",
    "region": "澳门",
    "countryCode": "MO",
    "timeZone": "Asia/Macau",
+   "latitude": 22.1987,
+   "longitude": 113.5439,
    "tags": [
     "cn",
     "cn-hmt"
@@ -46830,12 +46949,16 @@
   {
    "id": "cn-eb953d8337",
    "name": "山东卫视伴音",
-   "region": "网络电台",
+   "city": "山东",
+   "cityLevel": "province",
+   "region": "山东",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 36.6712,
+   "longitude": 117.0199,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -46854,12 +46977,16 @@
   {
    "id": "cn-deaac5c3b2",
    "name": "湖北卫视伴音",
-   "region": "网络电台",
+   "city": "湖北",
+   "cityLevel": "province",
+   "region": "湖北",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 30.5466,
+   "longitude": 114.3417,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -46928,12 +47055,15 @@
   {
    "id": "cn-cb75db4794",
    "name": "怀柔综合广播",
-   "region": "网络电台",
+   "city": "北京",
+   "region": "北京",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 39.9042,
+   "longitude": 116.4074,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -46952,9 +47082,13 @@
   {
    "id": "cn-e5b5ccbd99",
    "name": "CanCheers",
+   "city": "台湾",
+   "cityLevel": "province",
    "region": "台湾",
    "countryCode": "TW",
    "timeZone": "Asia/Taipei",
+   "latitude": 23.7,
+   "longitude": 121.0,
    "tags": [
     "cn",
     "cn-hmt"
@@ -46976,9 +47110,12 @@
   {
    "id": "cn-b8ce74beeb",
    "name": "M80 Radio Macau - 90s",
+   "city": "澳门",
    "region": "澳门",
    "countryCode": "MO",
    "timeZone": "Asia/Macau",
+   "latitude": 22.1987,
+   "longitude": 113.5439,
    "tags": [
     "cn",
     "cn-hmt"
@@ -47000,9 +47137,12 @@
   {
    "id": "cn-b0a3b29638",
    "name": "大連都市之聲廣播（HLS）",
+   "city": "香港",
    "region": "香港",
    "countryCode": "HK",
    "timeZone": "Asia/Hong_Kong",
+   "latitude": 22.3193,
+   "longitude": 114.1694,
    "tags": [
     "cn",
     "cn-hmt"
@@ -47024,9 +47164,12 @@
   {
    "id": "cn-a8f310346a",
    "name": "YW City Radio - Macau 954 AM（HLS）",
+   "city": "澳门",
    "region": "澳门",
    "countryCode": "MO",
    "timeZone": "Asia/Macau",
+   "latitude": 22.1987,
+   "longitude": 113.5439,
    "tags": [
     "cn",
     "cn-hmt"
@@ -47120,9 +47263,13 @@
   {
    "id": "cn-60752901ec",
    "name": "Boss Online Radio",
+   "city": "台湾",
+   "cityLevel": "province",
    "region": "台湾",
    "countryCode": "TW",
    "timeZone": "Asia/Taipei",
+   "latitude": 23.7,
+   "longitude": 121.0,
    "tags": [
     "cn",
     "cn-hmt"
@@ -47168,9 +47315,13 @@
   {
    "id": "cn-4b1d7d04b2",
    "name": "栗子的輕音樂",
+   "city": "台湾",
+   "cityLevel": "province",
    "region": "台湾",
    "countryCode": "TW",
    "timeZone": "Asia/Taipei",
+   "latitude": 23.7,
+   "longitude": 121.0,
    "tags": [
     "cn",
     "cn-hmt"
@@ -47192,9 +47343,13 @@
   {
    "id": "cn-be9e1e4c48",
    "name": "君弘廣播電台｜君弘保健室",
+   "city": "台湾",
+   "cityLevel": "province",
    "region": "台湾",
    "countryCode": "TW",
    "timeZone": "Asia/Taipei",
+   "latitude": 23.7,
+   "longitude": 121.0,
    "tags": [
     "cn",
     "cn-hmt"
@@ -47216,9 +47371,12 @@
   {
    "id": "cn-38a231ce92",
    "name": "双溪法会",
+   "city": "香港",
    "region": "香港",
    "countryCode": "HK",
    "timeZone": "Asia/Hong_Kong",
+   "latitude": 22.3193,
+   "longitude": 114.1694,
    "tags": [
     "cn",
     "cn-hmt"
@@ -47240,9 +47398,12 @@
   {
    "id": "cn-49efa57c84",
    "name": "中山環保旅遊之聲（HLS）",
+   "city": "香港",
    "region": "香港",
    "countryCode": "HK",
    "timeZone": "Asia/Hong_Kong",
+   "latitude": 22.3193,
+   "longitude": 114.1694,
    "tags": [
     "cn",
     "cn-hmt"
@@ -47336,12 +47497,16 @@
   {
    "id": "cn-e61395c84c",
    "name": "江西卫视伴音",
-   "region": "网络电台",
+   "city": "江西",
+   "cityLevel": "province",
+   "region": "江西",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 28.6367,
+   "longitude": 115.8163,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -47384,12 +47549,15 @@
   {
    "id": "cn-6a8da52692",
    "name": "重庆卫视伴音",
-   "region": "网络电台",
+   "city": "重庆",
+   "region": "重庆",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 29.5628,
+   "longitude": 106.5516,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -47432,12 +47600,15 @@
   {
    "id": "cn-1c8f840966",
    "name": "太谷综合广播",
-   "region": "网络电台",
+   "city": "太谷",
+   "region": "山西",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 37.4213,
+   "longitude": 112.5513,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -47480,12 +47651,15 @@
   {
    "id": "cn-4f3da08dda",
    "name": "锦州综合频道",
-   "region": "网络电台",
+   "city": "锦州",
+   "region": "辽宁",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 41.0957,
+   "longitude": 121.1268,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -47576,12 +47750,15 @@
   {
    "id": "cn-3d7f6f4f28",
    "name": "杭州音乐时尚广播",
-   "region": "网络电台",
+   "city": "杭州",
+   "region": "浙江",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 30.2469,
+   "longitude": 120.2098,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -47624,9 +47801,12 @@
   {
    "id": "cn-e9c595299d",
    "name": "SZR 城市 FM 97.1 Macau - HD2",
+   "city": "澳门",
    "region": "澳门",
    "countryCode": "MO",
    "timeZone": "Asia/Macau",
+   "latitude": 22.1987,
+   "longitude": 113.5439,
    "tags": [
     "cn",
     "cn-hmt"
@@ -47674,12 +47854,15 @@
   {
    "id": "cn-621bec920e",
    "name": "四平综合广播",
-   "region": "网络电台",
+   "city": "四平",
+   "region": "吉林",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 43.1664,
+   "longitude": 124.3504,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -47698,12 +47881,15 @@
   {
    "id": "cn-dedec00f2b",
    "name": "青岛FM96.4 CGTN Radio",
-   "region": "网络电台",
+   "city": "青岛",
+   "region": "山东",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 36.0671,
+   "longitude": 120.3826,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -47722,12 +47908,15 @@
   {
    "id": "cn-22ff0c08a6",
    "name": "天津卫视伴音",
-   "region": "网络电台",
+   "city": "天津",
+   "region": "天津",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 39.0842,
+   "longitude": 117.201,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -47746,12 +47935,16 @@
   {
    "id": "cn-2b68a4901c",
    "name": "广西文艺广播 FM950广西音乐台（HLS）",
-   "region": "网络电台",
+   "city": "广西",
+   "cityLevel": "province",
+   "region": "广西",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 22.8155,
+   "longitude": 108.3275,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -47794,12 +47987,16 @@
   {
    "id": "cn-be2b480292",
    "name": "黑龙江卫视伴音",
-   "region": "网络电台",
+   "city": "黑龙江",
+   "cityLevel": "province",
+   "region": "黑龙江",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 45.7424,
+   "longitude": 126.6617,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -47890,12 +48087,16 @@
   {
    "id": "cn-89bc851968",
    "name": "辽宁卫视伴音",
-   "region": "网络电台",
+   "city": "辽宁",
+   "cityLevel": "province",
+   "region": "辽宁",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 41.8362,
+   "longitude": 123.4314,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -47986,12 +48187,15 @@
   {
    "id": "cn-e085373619",
    "name": "DLR-5 大连少儿广播（HLS）",
-   "region": "网络电台",
+   "city": "大连",
+   "region": "辽宁",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 38.9141,
+   "longitude": 121.6148,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -48058,12 +48262,16 @@
   {
    "id": "cn-eb25dd0806",
    "name": "辽宁都市广播",
-   "region": "网络电台",
+   "city": "辽宁",
+   "cityLevel": "province",
+   "region": "辽宁",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 41.8362,
+   "longitude": 123.4314,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -48106,12 +48314,15 @@
   {
    "id": "cn-e61e454eb3",
    "name": "抚顺经济交通广播",
-   "region": "网络电台",
+   "city": "抚顺",
+   "region": "辽宁",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 41.8809,
+   "longitude": 123.9572,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -48130,12 +48341,16 @@
   {
    "id": "cn-6f8c03d30e",
    "name": "四川卫视伴音",
-   "region": "网络电台",
+   "city": "四川",
+   "cityLevel": "province",
+   "region": "四川",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 30.6512,
+   "longitude": 104.0758,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -48154,12 +48369,15 @@
   {
    "id": "cn-ff5d5ed7aa",
    "name": "马鞍山生活故事广播",
-   "region": "网络电台",
+   "city": "马鞍山",
+   "region": "安徽",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 31.6704,
+   "longitude": 118.507,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -48178,12 +48396,16 @@
   {
    "id": "cn-78b7604d18",
    "name": "湖南金鹰955|Hunan",
-   "region": "网络电台",
+   "city": "湖南",
+   "cityLevel": "province",
+   "region": "湖南",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 28.1127,
+   "longitude": 112.9836,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -48226,12 +48448,15 @@
   {
    "id": "cn-91e3b2d4e8",
    "name": "涞水县怀旧音乐广播895（HLS）",
-   "region": "网络电台",
+   "city": "涞水",
+   "region": "河北",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 39.3943,
+   "longitude": 115.7139,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -48250,12 +48475,15 @@
   {
    "id": "cn-8f2920aaa5",
    "name": "青岛FM9.26（HLS）",
-   "region": "网络电台",
+   "city": "青岛",
+   "region": "山东",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 36.0671,
+   "longitude": 120.3826,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -48322,12 +48550,16 @@
   {
    "id": "cn-930260536d",
    "name": "新疆文化旅游广播",
-   "region": "网络电台",
+   "city": "新疆",
+   "cityLevel": "province",
+   "region": "新疆",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 43.793,
+   "longitude": 87.6277,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -48346,12 +48578,16 @@
   {
    "id": "cn-e87c47ffcb",
    "name": "福建东南卫视伴音",
-   "region": "网络电台",
+   "city": "福建",
+   "cityLevel": "province",
+   "region": "福建",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 26.1008,
+   "longitude": 119.2951,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -48370,12 +48606,16 @@
   {
    "id": "cn-d1bf319df6",
    "name": "云南卫视伴音",
-   "region": "网络电台",
+   "city": "云南",
+   "cityLevel": "province",
+   "region": "云南",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 25.0458,
+   "longitude": 102.71,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -48418,12 +48658,16 @@
   {
    "id": "cn-f2b3abfadd",
    "name": "宁夏卫视伴音",
-   "region": "网络电台",
+   "city": "宁夏",
+   "cityLevel": "province",
+   "region": "宁夏",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 38.4726,
+   "longitude": 106.2591,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -48514,12 +48758,16 @@
   {
    "id": "cn-e9511264aa",
    "name": "辽宁资讯广播",
-   "region": "网络电台",
+   "city": "辽宁",
+   "cityLevel": "province",
+   "region": "辽宁",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 41.8362,
+   "longitude": 123.4314,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -48538,12 +48786,15 @@
   {
    "id": "cn-f43cfea6d6",
    "name": "抚顺音乐广播",
-   "region": "网络电台",
+   "city": "抚顺",
+   "region": "辽宁",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 41.8809,
+   "longitude": 123.9572,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -48562,12 +48813,15 @@
   {
    "id": "cn-60f29a8a62",
    "name": "无锡新闻综合广播AM1161（HLS）",
-   "region": "网络电台",
+   "city": "无锡",
+   "region": "江苏",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 31.4912,
+   "longitude": 120.3119,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -48586,12 +48840,15 @@
   {
    "id": "cn-5a3c707ae1",
    "name": "抚顺综合广播",
-   "region": "网络电台",
+   "city": "抚顺",
+   "region": "辽宁",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 41.8809,
+   "longitude": 123.9572,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -48610,12 +48867,15 @@
   {
    "id": "cn-dcec63886b",
    "name": "丽水综合广播",
-   "region": "网络电台",
+   "city": "丽水",
+   "region": "浙江",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 28.4676,
+   "longitude": 119.9228,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -48634,12 +48894,15 @@
   {
    "id": "cn-1384ea5239",
    "name": "长治交通广播（HLS）",
-   "region": "网络电台",
+   "city": "长治",
+   "region": "山西",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 36.1954,
+   "longitude": 113.1164,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -48658,12 +48921,15 @@
   {
    "id": "cn-e500bc0e9c",
    "name": "白山交通广播",
-   "region": "网络电台",
+   "city": "白山",
+   "region": "吉林",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 41.944,
+   "longitude": 126.4147,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -48682,12 +48948,15 @@
   {
    "id": "cn-51ffc619be",
    "name": "唐山曹妃甸之声",
-   "region": "网络电台",
+   "city": "唐山",
+   "region": "河北",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 39.6309,
+   "longitude": 118.1802,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -48730,12 +48999,15 @@
   {
    "id": "cn-82064d4ed1",
    "name": "喀什综合广播",
-   "region": "网络电台",
+   "city": "喀什",
+   "region": "新疆",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 39.4705,
+   "longitude": 75.9897,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -48778,12 +49050,15 @@
   {
    "id": "cn-b39acac050",
    "name": "北仑电台（HLS）",
-   "region": "网络电台",
+   "city": "北仑",
+   "region": "浙江",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 29.8998,
+   "longitude": 121.8442,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -48802,12 +49077,15 @@
   {
    "id": "cn-c1e25c1c1a",
    "name": "黄岛综合广播",
-   "region": "网络电台",
+   "city": "黄岛",
+   "region": "山东",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 35.9609,
+   "longitude": 120.1981,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -48826,12 +49104,15 @@
   {
    "id": "cn-9e90851d33",
    "name": "扬州经济音乐广播",
-   "region": "网络电台",
+   "city": "扬州",
+   "region": "江苏",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 32.3942,
+   "longitude": 119.4129,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -48850,12 +49131,16 @@
   {
    "id": "cn-f249fdefa1",
    "name": "甘肃卫视伴音",
-   "region": "网络电台",
+   "city": "甘肃",
+   "cityLevel": "province",
+   "region": "甘肃",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 36.0596,
+   "longitude": 103.8264,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -48874,12 +49159,16 @@
   {
    "id": "cn-097dc557e5",
    "name": "青海卫视伴音",
-   "region": "网络电台",
+   "city": "青海",
+   "cityLevel": "province",
+   "region": "青海",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 36.6209,
+   "longitude": 101.7803,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -48898,12 +49187,16 @@
   {
    "id": "cn-504bb2ec1d",
    "name": "新疆卫视伴音",
-   "region": "网络电台",
+   "city": "新疆",
+   "cityLevel": "province",
+   "region": "新疆",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 43.793,
+   "longitude": 87.6277,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -48947,12 +49240,15 @@
   {
    "id": "cn-9fee7387bd",
    "name": "闵行综合广播",
-   "region": "网络电台",
+   "city": "上海",
+   "region": "上海",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 31.2304,
+   "longitude": 121.4737,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -48995,12 +49291,15 @@
   {
    "id": "cn-896fbdb9b2",
    "name": "金华交通音乐广播",
-   "region": "网络电台",
+   "city": "金华",
+   "region": "浙江",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 29.0792,
+   "longitude": 119.6472,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -49019,12 +49318,16 @@
   {
    "id": "cn-a610a24edd",
    "name": "Sichuan News 四川综合广播FM98.1（HLS）",
-   "region": "网络电台",
+   "city": "四川",
+   "cityLevel": "province",
+   "region": "四川",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 30.6512,
+   "longitude": 104.0758,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -49043,12 +49346,15 @@
   {
    "id": "cn-2e57df301d",
    "name": "嘉兴交通经济广播 FM92.2（HLS）",
-   "region": "网络电台",
+   "city": "嘉兴",
+   "region": "浙江",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 30.7462,
+   "longitude": 120.7555,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -49067,12 +49373,15 @@
   {
    "id": "cn-e3f1519cbd",
    "name": "嘉兴对农广播 FM88.2（HLS）",
-   "region": "网络电台",
+   "city": "嘉兴",
+   "region": "浙江",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 30.7462,
+   "longitude": 120.7555,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -49091,12 +49400,16 @@
   {
    "id": "cn-419eea1fec",
    "name": "山西卫视伴音",
-   "region": "网络电台",
+   "city": "山西",
+   "cityLevel": "province",
+   "region": "山西",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 37.8735,
+   "longitude": 112.5627,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -49115,12 +49428,16 @@
   {
    "id": "cn-9caead072b",
    "name": "贵州卫视伴音",
-   "region": "网络电台",
+   "city": "贵州",
+   "cityLevel": "province",
+   "region": "贵州",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 26.6001,
+   "longitude": 106.7055,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -49189,12 +49506,15 @@
   {
    "id": "cn-aade541b4b",
    "name": "梅县客都之声（HLS）",
-   "region": "网络电台",
+   "city": "梅县",
+   "region": "广东",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 24.2659,
+   "longitude": 116.0817,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -49213,12 +49533,15 @@
   {
    "id": "cn-c33df5facc",
    "name": "唐山经济广播（HLS）",
-   "region": "网络电台",
+   "city": "唐山",
+   "region": "河北",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 39.6309,
+   "longitude": 118.1802,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -49237,12 +49560,15 @@
   {
    "id": "cn-809e9c9749",
    "name": "江夏综合广播 魅力FM1064城市生活音乐广播",
-   "region": "网络电台",
+   "city": "江夏",
+   "region": "湖北",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 30.3763,
+   "longitude": 114.3191,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -49261,12 +49587,15 @@
   {
    "id": "cn-1a4039468f",
    "name": "淮安交通文艺（HLS）",
-   "region": "网络电台",
+   "city": "淮安",
+   "region": "江苏",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 33.5511,
+   "longitude": 119.1132,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -49285,12 +49614,15 @@
   {
    "id": "cn-a926dc67aa",
    "name": "昌黎广播 FM97.8",
-   "region": "网络电台",
+   "city": "昌黎",
+   "region": "河北",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 39.7009,
+   "longitude": 119.1996,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -49309,12 +49641,15 @@
   {
    "id": "cn-5a1a823a68",
    "name": "江门新会电台",
-   "region": "网络电台",
+   "city": "江门",
+   "region": "广东",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 22.579,
+   "longitude": 113.0815,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -49333,12 +49668,15 @@
   {
    "id": "cn-d5f8a002e4",
    "name": "榆林生活资讯",
-   "region": "网络电台",
+   "city": "榆林",
+   "region": "陕西",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 38.2854,
+   "longitude": 109.7345,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -49357,12 +49695,15 @@
   {
    "id": "cn-62cbcc9859",
    "name": "晋江电视台",
-   "region": "网络电台",
+   "city": "晋江",
+   "region": "福建",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 24.7816,
+   "longitude": 118.5517,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -49381,12 +49722,15 @@
   {
    "id": "cn-2cfe02ba5f",
    "name": "嘉善新闻综合广播",
-   "region": "网络电台",
+   "city": "嘉善",
+   "region": "浙江",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 30.8309,
+   "longitude": 120.926,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -49479,12 +49823,16 @@
   {
    "id": "cn-bbefff8495",
    "name": "广东卫视伴音",
-   "region": "网络电台",
+   "city": "广东",
+   "cityLevel": "province",
+   "region": "广东",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 23.1323,
+   "longitude": 113.2664,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -49527,12 +49875,16 @@
   {
    "id": "cn-c439d3ade8",
    "name": "广西卫视伴音",
-   "region": "网络电台",
+   "city": "广西",
+   "cityLevel": "province",
+   "region": "广西",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 22.8155,
+   "longitude": 108.3275,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -49551,12 +49903,15 @@
   {
    "id": "cn-af924326e6",
    "name": "衢州综合广播 FM105.3",
-   "region": "网络电台",
+   "city": "衢州",
+   "region": "浙江",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 28.9701,
+   "longitude": 118.8595,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -49575,12 +49930,16 @@
   {
    "id": "cn-73489178e6",
    "name": "内蒙古卫视伴音",
-   "region": "网络电台",
+   "city": "内蒙古",
+   "cityLevel": "province",
+   "region": "内蒙古",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 40.8174,
+   "longitude": 111.7663,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -49623,12 +49982,16 @@
   {
    "id": "cn-6278aeb413",
    "name": "西藏卫视伴音",
-   "region": "网络电台",
+   "city": "西藏",
+   "cityLevel": "province",
+   "region": "西藏",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 29.6475,
+   "longitude": 91.1175,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -49671,12 +50034,16 @@
   {
    "id": "cn-9efdf86c36",
    "name": "陕西卫视伴音",
-   "region": "网络电台",
+   "city": "陕西",
+   "cityLevel": "province",
+   "region": "陕西",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 34.2655,
+   "longitude": 108.9543,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -49743,12 +50110,15 @@
   {
    "id": "cn-5f106de25a",
    "name": "沈阳新闻综合广播",
-   "region": "网络电台",
+   "city": "沈阳",
+   "region": "辽宁",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 41.6773,
+   "longitude": 123.465,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -49767,12 +50137,15 @@
   {
    "id": "cn-96aedc12e3",
    "name": "张家口旅游广播",
-   "region": "网络电台",
+   "city": "张家口",
+   "region": "河北",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 40.7685,
+   "longitude": 114.8863,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -49791,12 +50164,15 @@
   {
    "id": "cn-b5ce7de0e8",
    "name": "张家口综合广播",
-   "region": "网络电台",
+   "city": "张家口",
+   "region": "河北",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 40.7685,
+   "longitude": 114.8863,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -49815,12 +50191,15 @@
   {
    "id": "cn-16b653e9b0",
    "name": "南昌综合广播",
-   "region": "网络电台",
+   "city": "南昌",
+   "region": "江西",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 28.6829,
+   "longitude": 115.8582,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -49839,12 +50218,15 @@
   {
    "id": "cn-db5728dbb6",
    "name": "金华对农广播",
-   "region": "网络电台",
+   "city": "金华",
+   "region": "浙江",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 29.0792,
+   "longitude": 119.6472,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -49863,12 +50245,15 @@
   {
    "id": "cn-308a1d6e60",
    "name": "金华综合广播",
-   "region": "网络电台",
+   "city": "金华",
+   "region": "浙江",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 29.0792,
+   "longitude": 119.6472,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -49887,12 +50272,15 @@
   {
    "id": "cn-8d37e25a63",
    "name": "丽水交通音乐广播",
-   "region": "网络电台",
+   "city": "丽水",
+   "region": "浙江",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 28.4676,
+   "longitude": 119.9228,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -49911,12 +50299,15 @@
   {
    "id": "cn-e53e7cbf6b",
    "name": "马鞍山交通音乐广播",
-   "region": "网络电台",
+   "city": "马鞍山",
+   "region": "安徽",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 31.6704,
+   "longitude": 118.507,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -49935,12 +50326,15 @@
   {
    "id": "cn-9cbffa1781",
    "name": "马鞍山综合广播",
-   "region": "网络电台",
+   "city": "马鞍山",
+   "region": "安徽",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 31.6704,
+   "longitude": 118.507,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -49959,12 +50353,15 @@
   {
    "id": "cn-2063411cbf",
    "name": "北海交通音乐广播 BTR FM99.1（HLS）",
-   "region": "网络电台",
+   "city": "北海",
+   "region": "广西",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 21.4813,
+   "longitude": 109.1202,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -49983,12 +50380,15 @@
   {
    "id": "cn-8bafc90c21",
    "name": "松原大众生活（HLS）",
-   "region": "网络电台",
+   "city": "松原",
+   "region": "吉林",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 45.1415,
+   "longitude": 124.825,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -50007,12 +50407,15 @@
   {
    "id": "cn-747cf8e810",
    "name": "历城区融媒体中心综合广播",
-   "region": "网络电台",
+   "city": "历城",
+   "region": "山东",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 36.6803,
+   "longitude": 117.0652,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -50031,12 +50434,15 @@
   {
    "id": "cn-0aa495c13e",
    "name": "靖州综合广播（HLS）",
-   "region": "网络电台",
+   "city": "靖州",
+   "region": "湖南",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 26.5751,
+   "longitude": 109.6963,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -50055,12 +50461,15 @@
   {
    "id": "cn-887608e4ff",
    "name": "新安县乐享1007（HLS）",
-   "region": "网络电台",
+   "city": "新安",
+   "region": "河南",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 34.7283,
+   "longitude": 112.1324,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -50079,12 +50488,16 @@
   {
    "id": "cn-7a4de0a524",
    "name": "CNR-15 中国交通广播甘肃",
-   "region": "网络电台",
+   "city": "甘肃",
+   "cityLevel": "province",
+   "region": "甘肃",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 36.0596,
+   "longitude": 103.8264,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -50179,12 +50592,15 @@
   {
    "id": "cn-139c7e1a1f",
    "name": "张家口农业经济广播（HLS）",
-   "region": "网络电台",
+   "city": "张家口",
+   "region": "河北",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 40.7685,
+   "longitude": 114.8863,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -50203,12 +50619,15 @@
   {
    "id": "cn-fb049a3d8e",
    "name": "温州综合广播（HLS）",
-   "region": "网络电台",
+   "city": "温州",
+   "region": "浙江",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 27.9938,
+   "longitude": 120.6994,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -50227,12 +50646,15 @@
   {
    "id": "cn-e62229e232",
    "name": "赤峰农村牧区广播（HLS）",
-   "region": "网络电台",
+   "city": "赤峰",
+   "region": "内蒙古",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 42.2578,
+   "longitude": 118.8869,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -50251,12 +50673,15 @@
   {
    "id": "cn-e1bcb317e7",
    "name": "聊城经济广播（HLS）",
-   "region": "网络电台",
+   "city": "聊城",
+   "region": "山东",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 36.4567,
+   "longitude": 115.9854,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -50275,12 +50700,15 @@
   {
    "id": "cn-115273e7d2",
    "name": "常州新闻综合广播",
-   "region": "网络电台",
+   "city": "常州",
+   "region": "江苏",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 31.8112,
+   "longitude": 119.9741,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -50299,12 +50727,15 @@
   {
    "id": "cn-f3913d41e0",
    "name": "安阳音乐生活广播（HLS）",
-   "region": "网络电台",
+   "city": "安阳",
+   "region": "河南",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 36.0976,
+   "longitude": 114.3924,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -50349,12 +50780,15 @@
   {
    "id": "cn-97199cf190",
    "name": "昆明综合广播（HLS）",
-   "region": "网络电台",
+   "city": "昆明",
+   "region": "云南",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 24.8801,
+   "longitude": 102.8329,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -50373,12 +50807,15 @@
   {
    "id": "cn-8f929bf00e",
    "name": "临沂音乐科教广播（HLS）",
-   "region": "网络电台",
+   "city": "临沂",
+   "region": "山东",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 35.1047,
+   "longitude": 118.3564,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -50423,12 +50860,15 @@
   {
    "id": "cn-7ea32572e0",
    "name": "项城广播-国风国潮105.9",
-   "region": "网络电台",
+   "city": "项城",
+   "region": "河南",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 33.4658,
+   "longitude": 114.8753,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -50447,12 +50887,15 @@
   {
    "id": "cn-ffd0b3bc26",
    "name": "宜章综合广播（HLS）",
-   "region": "网络电台",
+   "city": "宜章",
+   "region": "湖南",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 25.3999,
+   "longitude": 112.9487,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -50471,12 +50914,15 @@
   {
    "id": "cn-627b856bd7",
    "name": "江油综合广播",
-   "region": "网络电台",
+   "city": "江油",
+   "region": "四川",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 31.778,
+   "longitude": 104.7459,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -50495,12 +50941,15 @@
   {
    "id": "cn-0b8ccccf7e",
    "name": "周村区广播电视台",
-   "region": "网络电台",
+   "city": "周村",
+   "region": "山东",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 36.8031,
+   "longitude": 117.8699,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -50519,12 +50968,15 @@
   {
    "id": "cn-607d60e9d9",
    "name": "黔西南综合广播（HLS）",
-   "region": "网络电台",
+   "city": "黔西南",
+   "region": "贵州",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 25.0879,
+   "longitude": 104.9064,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -50543,12 +50995,15 @@
   {
    "id": "cn-4bc412be43",
    "name": "江门新会电台 mp3（HLS）",
-   "region": "网络电台",
+   "city": "江门",
+   "region": "广东",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 22.579,
+   "longitude": 113.0815,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -50567,12 +51022,15 @@
   {
    "id": "cn-e5ac67f125",
    "name": "岳阳县综合广播",
-   "region": "网络电台",
+   "city": "岳阳",
+   "region": "湖南",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 29.1441,
+   "longitude": 113.1164,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -50591,12 +51049,15 @@
   {
    "id": "cn-1dd2bdf6d7",
    "name": "呼图壁县5G智慧电台（HLS）",
-   "region": "网络电台",
+   "city": "呼图壁",
+   "region": "新疆",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 44.1794,
+   "longitude": 86.8716,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -50615,12 +51076,15 @@
   {
    "id": "cn-d4f353e0b4",
    "name": "寿光广播电视台（HLS）",
-   "region": "网络电台",
+   "city": "寿光",
+   "region": "山东",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 36.8558,
+   "longitude": 118.7907,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -50639,12 +51103,15 @@
   {
    "id": "cn-7d072bc4df",
    "name": "景县综合广播",
-   "region": "网络电台",
+   "city": "景县",
+   "region": "河北",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 37.6923,
+   "longitude": 116.2706,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -50663,12 +51130,15 @@
   {
    "id": "cn-f0a54c4de3",
    "name": "聊城交通广播（HLS）",
-   "region": "网络电台",
+   "city": "聊城",
+   "region": "山东",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 36.4567,
+   "longitude": 115.9854,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -50687,12 +51157,15 @@
   {
    "id": "cn-2bf52f6062",
    "name": "平顶山交通广播",
-   "region": "网络电台",
+   "city": "平顶山",
+   "region": "河南",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 33.7662,
+   "longitude": 113.1927,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -50737,12 +51210,16 @@
   {
    "id": "cn-a5d8ecb77f",
    "name": "甘肃移动电视",
-   "region": "网络电台",
+   "city": "甘肃",
+   "cityLevel": "province",
+   "region": "甘肃",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 36.0596,
+   "longitude": 103.8264,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -50761,12 +51238,15 @@
   {
    "id": "cn-e5327ec26a",
    "name": "兴和综合广播",
-   "region": "网络电台",
+   "city": "兴和",
+   "region": "内蒙古",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 40.8723,
+   "longitude": 113.8342,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -50785,12 +51265,15 @@
   {
    "id": "cn-4fdd45f630",
    "name": "临汾音乐广播",
-   "region": "网络电台",
+   "city": "临汾",
+   "region": "山西",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 36.088,
+   "longitude": 111.519,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -50809,12 +51292,15 @@
   {
    "id": "cn-38079dcb06",
    "name": "临汾交通文艺广播",
-   "region": "网络电台",
+   "city": "临汾",
+   "region": "山西",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 36.088,
+   "longitude": 111.519,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -50857,12 +51343,16 @@
   {
    "id": "cn-d822037b47",
    "name": "甘肃农村广播",
-   "region": "网络电台",
+   "city": "甘肃",
+   "cityLevel": "province",
+   "region": "甘肃",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 36.0596,
+   "longitude": 103.8264,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -50905,12 +51395,15 @@
   {
    "id": "cn-12ad739664",
    "name": "厦门综合广播",
-   "region": "网络电台",
+   "city": "厦门",
+   "region": "福建",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 24.4797,
+   "longitude": 118.0892,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -50977,12 +51470,15 @@
   {
    "id": "cn-b68d15bfe1",
    "name": "张家口城市生活广播",
-   "region": "网络电台",
+   "city": "张家口",
+   "region": "河北",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 40.7685,
+   "longitude": 114.8863,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -51001,12 +51497,15 @@
   {
    "id": "cn-68331e62a0",
    "name": "银川综合广播",
-   "region": "网络电台",
+   "city": "银川",
+   "region": "宁夏",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 38.4872,
+   "longitude": 106.2309,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -51025,12 +51524,15 @@
   {
    "id": "cn-8502c143e8",
    "name": "银川都市经济广播",
-   "region": "网络电台",
+   "city": "银川",
+   "region": "宁夏",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 38.4872,
+   "longitude": 106.2309,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -51049,12 +51551,15 @@
   {
    "id": "cn-cbbdaf413b",
    "name": "银川交通音乐广播",
-   "region": "网络电台",
+   "city": "银川",
+   "region": "宁夏",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 38.4872,
+   "longitude": 106.2309,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -51073,12 +51578,15 @@
   {
    "id": "cn-ed25d2876d",
    "name": "永宁电台 银川经典音乐广播",
-   "region": "网络电台",
+   "city": "永宁",
+   "region": "宁夏",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 38.2774,
+   "longitude": 106.2531,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -51097,12 +51605,15 @@
   {
    "id": "cn-6c406747ac",
    "name": "宿州交通广播",
-   "region": "网络电台",
+   "city": "宿州",
+   "region": "安徽",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 33.6473,
+   "longitude": 116.9642,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -51121,12 +51632,15 @@
   {
    "id": "cn-d3f8ffa6fb",
    "name": "广州青少年广播",
-   "region": "网络电台",
+   "city": "广州",
+   "region": "广东",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 23.1291,
+   "longitude": 113.2644,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -51145,12 +51659,15 @@
   {
    "id": "cn-f5bc32cb9c",
    "name": "泉州交通广播",
-   "region": "网络电台",
+   "city": "泉州",
+   "region": "福建",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 24.8741,
+   "longitude": 118.6757,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -51169,12 +51686,15 @@
   {
    "id": "cn-bb425e0f05",
    "name": "郴州交通广播",
-   "region": "网络电台",
+   "city": "郴州",
+   "region": "湖南",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 25.7705,
+   "longitude": 113.015,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -51219,12 +51739,15 @@
   {
    "id": "cn-dd671f8843",
    "name": "花都人民广播电台（HLS）",
-   "region": "网络电台",
+   "city": "花都",
+   "region": "广东",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 23.4037,
+   "longitude": 113.2205,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -51295,12 +51818,15 @@
   {
    "id": "cn-62ec392883",
    "name": "保山综合广播",
-   "region": "网络电台",
+   "city": "保山",
+   "region": "云南",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 25.112,
+   "longitude": 99.1618,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -51345,12 +51871,15 @@
   {
    "id": "cn-60da14af2b",
    "name": "兵团二师铁门关综合广播",
-   "region": "网络电台",
+   "city": "铁门关",
+   "region": "新疆",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 41.8272,
+   "longitude": 85.5012,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -51369,12 +51898,15 @@
   {
    "id": "cn-119b933cbb",
    "name": "新乡综合广播（HLS）",
-   "region": "网络电台",
+   "city": "新乡",
+   "region": "河南",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 35.3037,
+   "longitude": 113.9268,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -51393,12 +51925,15 @@
   {
    "id": "cn-9a7ac454f7",
    "name": "合肥交通信息广播（HLS）",
-   "region": "网络电台",
+   "city": "合肥",
+   "region": "安徽",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 31.8206,
+   "longitude": 117.2272,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -51417,12 +51952,15 @@
   {
    "id": "cn-4ca1207199",
    "name": "烟台交通广播（HLS）",
-   "region": "网络电台",
+   "city": "烟台",
+   "region": "山东",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 37.4645,
+   "longitude": 121.4479,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -51441,12 +51979,15 @@
   {
    "id": "cn-a822d38bc6",
    "name": "黄山综合广播（HLS）",
-   "region": "网络电台",
+   "city": "黄山",
+   "region": "安徽",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 29.7152,
+   "longitude": 118.3383,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -51465,12 +52006,15 @@
   {
    "id": "cn-0eeac26278",
    "name": "巴彦淖尔综合广播（HLS）",
-   "region": "网络电台",
+   "city": "巴彦淖尔",
+   "region": "内蒙古",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 40.7432,
+   "longitude": 107.3877,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -51489,12 +52033,15 @@
   {
    "id": "cn-ba1c248b1d",
    "name": "乌鲁木齐旅游音乐广播（HLS）",
-   "region": "网络电台",
+   "city": "乌鲁木齐",
+   "region": "新疆",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 43.8256,
+   "longitude": 87.6168,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -51513,12 +52060,15 @@
   {
    "id": "cn-a12be88b40",
    "name": "淮安农村广播（HLS）",
-   "region": "网络电台",
+   "city": "淮安",
+   "region": "江苏",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 33.5511,
+   "longitude": 119.1132,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -51585,11 +52135,12 @@
   {
    "id": "cn-26255ddb02",
    "name": "Ifeng (Phoenix)",
+   "city": "香港",
    "region": "香港",
    "countryCode": "HK",
    "timeZone": "Asia/Hong_Kong",
-   "latitude": 22.2784,
-   "longitude": 114.1886,
+   "latitude": 22.3193,
+   "longitude": 114.1694,
    "tags": [
     "cn",
     "cn-hmt"
@@ -51611,9 +52162,12 @@
   {
    "id": "cn-2bf7f3c692",
    "name": "夜空傳情",
+   "city": "香港",
    "region": "香港",
    "countryCode": "HK",
    "timeZone": "Asia/Hong_Kong",
+   "latitude": 22.3193,
+   "longitude": 114.1694,
    "tags": [
     "cn",
     "cn-hmt"
@@ -51683,9 +52237,12 @@
   {
    "id": "cn-c18801eb8b",
    "name": "警察廣播電台 - 台北台",
+   "city": "台北",
    "region": "台湾",
    "countryCode": "TW",
    "timeZone": "Asia/Taipei",
+   "latitude": 25.0375,
+   "longitude": 121.5637,
    "tags": [
     "cn",
     "cn-hmt"
@@ -51707,9 +52264,13 @@
   {
    "id": "cn-6700bd1308",
    "name": "海峽之聲廣播電台",
+   "city": "台湾",
+   "cityLevel": "province",
    "region": "台湾",
    "countryCode": "TW",
    "timeZone": "Asia/Taipei",
+   "latitude": 23.7,
+   "longitude": 121.0,
    "tags": [
     "cn",
     "cn-hmt"
@@ -51731,9 +52292,12 @@
   {
    "id": "cn-32c075f329",
    "name": "深圳音樂廣播",
+   "city": "香港",
    "region": "香港",
    "countryCode": "HK",
    "timeZone": "Asia/Hong_Kong",
+   "latitude": 22.3193,
+   "longitude": 114.1694,
    "tags": [
     "cn",
     "cn-hmt"
@@ -51755,9 +52319,12 @@
   {
    "id": "cn-492970f1b3",
    "name": "AXR Hong Kong",
+   "city": "香港",
    "region": "香港",
    "countryCode": "HK",
    "timeZone": "Asia/Hong_Kong",
+   "latitude": 22.3193,
+   "longitude": 114.1694,
    "tags": [
     "cn",
     "cn-hmt"
@@ -51827,9 +52394,13 @@
   {
    "id": "cn-654ba61497",
    "name": "1766線上電臺-百家知識",
+   "city": "台湾",
+   "cityLevel": "province",
    "region": "台湾",
    "countryCode": "TW",
    "timeZone": "Asia/Taipei",
+   "latitude": 23.7,
+   "longitude": 121.0,
    "tags": [
     "cn",
     "cn-hmt"
@@ -51851,11 +52422,13 @@
   {
    "id": "cn-2a30846c59",
    "name": "牽手之聲網路台",
+   "city": "台湾",
+   "cityLevel": "province",
    "region": "台湾",
    "countryCode": "TW",
    "timeZone": "Asia/Taipei",
-   "latitude": 25.1131,
-   "longitude": 121.5561,
+   "latitude": 23.7,
+   "longitude": 121.0,
    "tags": [
     "cn",
     "cn-hmt"
@@ -51901,14 +52474,15 @@
   {
    "id": "cn-84863ab563",
    "name": "重庆私家车广播",
-   "region": "网络电台",
+   "city": "重庆",
+   "region": "重庆",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
-   "latitude": 29.5795,
-   "longitude": 106.5392,
+   "latitude": 29.5628,
+   "longitude": 106.5516,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -51927,9 +52501,12 @@
   {
    "id": "cn-3294f8cbc6",
    "name": "RADIO MARIA MACAU",
+   "city": "澳门",
    "region": "澳门",
    "countryCode": "MO",
    "timeZone": "Asia/Macau",
+   "latitude": 22.1987,
+   "longitude": 113.5439,
    "tags": [
     "cn",
     "cn-hmt"
@@ -51951,9 +52528,13 @@
   {
    "id": "cn-575ce537ed",
    "name": "大愛網路電台",
+   "city": "台湾",
+   "cityLevel": "province",
    "region": "台湾",
    "countryCode": "TW",
    "timeZone": "Asia/Taipei",
+   "latitude": 23.7,
+   "longitude": 121.0,
    "tags": [
     "cn",
     "cn-hmt"
@@ -51975,9 +52556,12 @@
   {
    "id": "cn-f393476637",
    "name": "深圳新聞廣播",
+   "city": "香港",
    "region": "香港",
    "countryCode": "HK",
    "timeZone": "Asia/Hong_Kong",
+   "latitude": 22.3193,
+   "longitude": 114.1694,
    "tags": [
     "cn",
     "cn-hmt"
@@ -52023,9 +52607,13 @@
   {
    "id": "cn-3b6364fd30",
    "name": "雲端新廣播",
+   "city": "台湾",
+   "cityLevel": "province",
    "region": "台湾",
    "countryCode": "TW",
    "timeZone": "Asia/Taipei",
+   "latitude": 23.7,
+   "longitude": 121.0,
    "tags": [
     "cn",
     "cn-hmt"
@@ -52097,12 +52685,15 @@
   {
    "id": "cn-f3c2e75b78",
    "name": "上海东广新闻资讯广播",
-   "region": "网络电台",
+   "city": "上海",
+   "region": "上海",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 31.2304,
+   "longitude": 121.4737,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -52145,9 +52736,12 @@
   {
    "id": "cn-1c6977615f",
    "name": "警察廣播電台 - 花蓮台",
+   "city": "花莲",
    "region": "台湾",
    "countryCode": "TW",
    "timeZone": "Asia/Taipei",
+   "latitude": 23.9872,
+   "longitude": 121.6016,
    "tags": [
     "cn",
     "cn-hmt"
@@ -52193,9 +52787,13 @@
   {
    "id": "cn-edcef23dbc",
    "name": "資悠網路廣播實驗電台",
+   "city": "台湾",
+   "cityLevel": "province",
    "region": "台湾",
    "countryCode": "TW",
    "timeZone": "Asia/Taipei",
+   "latitude": 23.7,
+   "longitude": 121.0,
    "tags": [
     "cn",
     "cn-hmt"
@@ -52241,9 +52839,12 @@
   {
    "id": "cn-6bda72658a",
    "name": "深圳生活廣播",
+   "city": "香港",
    "region": "香港",
    "countryCode": "HK",
    "timeZone": "Asia/Hong_Kong",
+   "latitude": 22.3193,
+   "longitude": 114.1694,
    "tags": [
     "cn",
     "cn-hmt"
@@ -52265,12 +52866,15 @@
   {
    "id": "cn-7bf393892a",
    "name": "彭州综合广播",
-   "region": "网络电台",
+   "city": "彭州",
+   "region": "四川",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 30.9902,
+   "longitude": 103.958,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -52289,12 +52893,15 @@
   {
    "id": "cn-c31a2265dd",
    "name": "襄阳交通音乐广播",
-   "region": "网络电台",
+   "city": "襄阳",
+   "region": "湖北",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 32.009,
+   "longitude": 112.1224,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -52337,12 +52944,15 @@
   {
    "id": "cn-38e4f68810",
    "name": "西宁交通文艺广播 FM104.3",
-   "region": "网络电台",
+   "city": "西宁",
+   "region": "青海",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 36.6171,
+   "longitude": 101.7782,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -52361,12 +52971,15 @@
   {
    "id": "cn-995a1db46c",
    "name": "浦口综合广播",
-   "region": "网络电台",
+   "city": "浦口",
+   "region": "江苏",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 32.0589,
+   "longitude": 118.628,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -52385,12 +52998,15 @@
   {
    "id": "cn-9b2672335e",
    "name": "哈尔滨电视台 娱乐频道",
-   "region": "网络电台",
+   "city": "哈尔滨",
+   "region": "黑龙江",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 45.8038,
+   "longitude": 126.535,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -52408,12 +53024,15 @@
   {
    "id": "cn-b9ccf8e2aa",
    "name": "哈尔滨电视台 生活频道",
-   "region": "网络电台",
+   "city": "哈尔滨",
+   "region": "黑龙江",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 45.8038,
+   "longitude": 126.535,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -52623,9 +53242,12 @@
   {
    "id": "cn-285636efc8",
    "name": "警察廣播電台 - 宜蘭台",
+   "city": "宜兰",
    "region": "台湾",
    "countryCode": "TW",
    "timeZone": "Asia/Taipei",
+   "latitude": 24.7021,
+   "longitude": 121.7378,
    "tags": [
     "cn",
     "cn-hmt"
@@ -52743,12 +53365,15 @@
   {
    "id": "cn-66119c78ea",
    "name": "禹州人民广播电台 调频FM93.4",
-   "region": "网络电台",
+   "city": "禹州",
+   "region": "河南",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 34.1407,
+   "longitude": 113.4885,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -52839,12 +53464,16 @@
   {
    "id": "cn-41c8913da7",
    "name": "浙江新闻频道",
-   "region": "网络电台",
+   "city": "浙江",
+   "cityLevel": "province",
+   "region": "浙江",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 30.2666,
+   "longitude": 120.1526,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -52863,12 +53492,15 @@
   {
    "id": "cn-82e834dd2f",
    "name": "太原综合广播",
-   "region": "网络电台",
+   "city": "太原",
+   "region": "山西",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 37.8706,
+   "longitude": 112.5489,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -52887,12 +53519,15 @@
   {
    "id": "cn-912fdb0f65",
    "name": "幸福956 大连新城乡广播",
-   "region": "网络电台",
+   "city": "大连",
+   "region": "辽宁",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 38.9141,
+   "longitude": 121.6148,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -52983,12 +53618,15 @@
   {
    "id": "cn-87f29bb92f",
    "name": "沈阳新民广播FM103.9",
-   "region": "网络电台",
+   "city": "沈阳",
+   "region": "辽宁",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 41.6773,
+   "longitude": 123.465,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -53151,12 +53789,15 @@
   {
    "id": "cn-02180ce3f8",
    "name": "哈尔滨电视台 新闻综合频道",
-   "region": "网络电台",
+   "city": "哈尔滨",
+   "region": "黑龙江",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 45.8038,
+   "longitude": 126.535,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -53174,12 +53815,15 @@
   {
    "id": "cn-a5f993867e",
    "name": "石狮人民广播电台",
-   "region": "网络电台",
+   "city": "石狮",
+   "region": "福建",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 24.7322,
+   "longitude": 118.6481,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -53198,12 +53842,15 @@
   {
    "id": "cn-e8148c4b74",
    "name": "盘锦综合广播",
-   "region": "网络电台",
+   "city": "盘锦",
+   "region": "辽宁",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 40.7198,
+   "longitude": 122.1706,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -53270,12 +53917,15 @@
   {
    "id": "cn-e974fffbe9",
    "name": "平潭综合广播FM98.5音乐艺术调频",
-   "region": "网络电台",
+   "city": "平潭",
+   "region": "福建",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 25.4987,
+   "longitude": 119.7902,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -53342,12 +53992,16 @@
   {
    "id": "cn-6106baeaaa",
    "name": "陕西青少广播",
-   "region": "网络电台",
+   "city": "陕西",
+   "cityLevel": "province",
+   "region": "陕西",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 34.2655,
+   "longitude": 108.9543,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -53366,12 +54020,15 @@
   {
    "id": "cn-be86d30690",
    "name": "哈尔滨电视台 影视频道",
-   "region": "网络电台",
+   "city": "哈尔滨",
+   "region": "黑龙江",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 45.8038,
+   "longitude": 126.535,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -53437,12 +54094,15 @@
   {
    "id": "cn-f478009d77",
    "name": "阳泉交通广播",
-   "region": "网络电台",
+   "city": "阳泉",
+   "region": "山西",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 37.857,
+   "longitude": 113.5805,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -53461,12 +54121,15 @@
   {
    "id": "cn-1480e4e504",
    "name": "温州私家车音乐广播",
-   "region": "网络电台",
+   "city": "温州",
+   "region": "浙江",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 27.9938,
+   "longitude": 120.6994,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -53485,12 +54148,15 @@
   {
    "id": "cn-dc44304277",
    "name": "诸暨人民广播电台",
-   "region": "网络电台",
+   "city": "诸暨",
+   "region": "浙江",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 29.7087,
+   "longitude": 120.2469,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -53509,12 +54175,15 @@
   {
    "id": "cn-7de63b23b8",
    "name": "武穴人民广播电台",
-   "region": "网络电台",
+   "city": "武穴",
+   "region": "湖北",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 29.8441,
+   "longitude": 115.5612,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -53533,12 +54202,15 @@
   {
    "id": "cn-f8a9e9d106",
    "name": "廊坊戏曲广播·飞扬105",
-   "region": "网络电台",
+   "city": "廊坊",
+   "region": "河北",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 39.538,
+   "longitude": 116.6838,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -53677,12 +54349,15 @@
   {
    "id": "cn-10ae922572",
    "name": "东方购物",
-   "region": "网络电台",
+   "city": "东方",
+   "region": "海南",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 19.0954,
+   "longitude": 108.6518,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
@@ -53749,12 +54424,15 @@
   {
    "id": "cn-7391370c58",
    "name": "涿州人民广播电台",
-   "region": "网络电台",
+   "city": "涿州",
+   "region": "河北",
    "countryCode": "CN",
    "timeZone": "Asia/Shanghai",
+   "latitude": 39.4853,
+   "longitude": 115.9744,
    "tags": [
     "cn",
-    "cn-net"
+    "cn-local"
    ],
    "streams": [
     {
