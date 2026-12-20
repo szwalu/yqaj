@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-20",
   "disabled": [
     "rb-000f6a5efdbb",
     "rb-05c3cfd32ad7",
@@ -91,7 +91,7 @@
     "ximalaya": true
   },
   "catalogs": {
-    "cn": "2026-12-19",
-    "intl": "2026-12-19"
+    "cn": "2026-12-20",
+    "intl": "2026-12-20"
   }
 }
