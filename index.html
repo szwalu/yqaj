@@ -7,23 +7,6 @@
 <meta name="description" content="一起爱记 YQAJ，做三件认真的小工具：鸡毛蒜皮（日记 + 记账）、词词不忘（背单词）、爱记古诗词（全家一起背古诗）。">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#fbf8f2">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#171310">
-<script>
-/* 主题初始化：必须在样式表之前同步执行，首帧就定好深/浅，避免闪一下。
-   优先级：用户手动选择（localStorage）> 系统 prefers-color-scheme。 */
-(function(){
-  var t=null;
-  try{t=localStorage.getItem('yqaj-theme')}catch(e){}
-  if(t!=='light'&&t!=='dark'){
-    t=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';
-  }
-  var root=document.documentElement;
-  root.dataset.theme=t;
-  root.style.colorScheme=t;
-  var c=(t==='dark')?'#171310':'#fbf8f2';
-  var metas=document.querySelectorAll('meta[name="theme-color"]');
-  for(var i=0;i<metas.length;i++)metas[i].setAttribute('content',c);
-})();
-</script>
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -82,45 +65,9 @@
 /* ---------- 黑暗模式 ----------
    暖炭底（与浅色的暖纸同色系），三款应用的底色压暗但保留各自色相；
    --a-dark / --a-em 在深色下是“提亮版”，用作文字色保证对比度。
-   两份变量表必须保持一致：一份给手动/脚本定主题，一份给无 JS 时跟随系统。 */
-:root[data-theme="dark"]{
-  color-scheme:dark;
-  --paper:oklch(17.5% .012 60);
-  --ink:oklch(93% .015 75);
-  --ink-2:oklch(79% .018 70);
-  --ink-3:oklch(66% .016 65);
-  --line:oklch(31% .014 60);
-  --deep:oklch(12% .01 55);
-  --surface:oklch(24% .014 60);
-  --surface-2:oklch(21.5% .013 60);
-  --nav-bg:oklch(17.5% .012 60/.82);
-  --ghost-bg:oklch(100% 0 0/.06);
-  --state-bg:oklch(100% 0 0/.10);
-  --shot-bg:oklch(100% 0 0/.055);
-  --store-bg:oklch(26% .014 60);
-  --store-line:oklch(36% .014 60);
-  --card-line:oklch(100% 0 0/.07);
-  --glow-1:oklch(40% .07 70/.32);
-  --glow-2:oklch(38% .06 30/.30);
-  --glow-3:oklch(38% .05 250/.32);
-  --accent-text:oklch(74% .15 50);
-  --actor-feet:oklch(72% .03 60);
-  --phone-bg:#000;
-  --phone-edge:oklch(42% .012 60);
-  --brand-filter:invert(1) hue-rotate(180deg);
-  --rate-last:oklch(74% .13 40);
-  --ios-tile:oklch(32% .01 60);
-  --go-dark-bg:oklch(92% .015 75);
-  --go-dark-fg:oklch(20% .02 55);
-  --go-off-bg:oklch(32% .012 60);
-  --watermark:.08;
-  --btn-dark-hover:oklch(84% .03 70);
-  --jmsp-a-dark:oklch(76% .13 52);--jmsp-a-em:oklch(74% .15 50);--jmsp-tint:oklch(24.5% .035 55);--jmsp-tint-2:oklch(31% .05 55);
-  --word-a-dark:oklch(78% .11 262);--word-a-em:oklch(74% .13 262);--word-tint:oklch(23.5% .04 262);--word-tint-2:oklch(30% .06 262);
-  --poem-a-dark:oklch(76% .12 32);--poem-a-em:oklch(72% .14 32);--poem-tint:oklch(24.5% .04 38);--poem-tint-2:oklch(31% .055 42);
-}
+   纯跟随系统（prefers-color-scheme），无手动开关、无脚本。 */
 @media (prefers-color-scheme:dark){
-  :root:not([data-theme]){
+  :root{
     color-scheme:dark;
     --paper:oklch(17.5% .012 60);
     --ink:oklch(93% .015 75);
@@ -206,14 +153,7 @@ img{display:block;max-width:100%}
 .nav-links a{transition:color .2s}
 .nav-links a:hover{color:var(--ink)}
 .nav .btn{height:38px;padding:0 20px;font-size:14px}
-.theme-toggle{flex:none;width:38px;height:38px;padding:0;border-radius:50%;border:1px solid var(--line);background:var(--ghost-bg);color:var(--ink-2);display:grid;place-items:center;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:color .25s,border-color .25s,background-color .35s ease,transform .25s}
-.theme-toggle:hover{color:var(--ink);border-color:var(--ink-3);transform:translateY(-1px)}
-.theme-toggle:focus-visible{outline:2px solid var(--accent-text);outline-offset:3px}
-.theme-toggle svg{width:18px;height:18px;stroke:currentColor;stroke-width:1.7;fill:none;stroke-linecap:round;stroke-linejoin:round}
-.theme-toggle .icon-sun{display:none}
-:root[data-theme="dark"] .theme-toggle .icon-sun{display:block}
-:root[data-theme="dark"] .theme-toggle .icon-moon{display:none}
-.no-js .theme-toggle{display:none}
+
 
 /* ---------- Hero ---------- */
 .hero{position:relative;overflow:hidden;padding:92px 0 0;text-align:center}
@@ -404,7 +344,7 @@ a.store:hover{transform:translateY(-3px);box-shadow:0 18px 30px -18px oklch(25% 
 .rv{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1),background-color .35s ease,color .35s ease,border-color .35s ease;transition-delay:var(--d,0s)}
 .rv.in{opacity:1;transform:none}
 .no-js .rv{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}body,.nav,.card,.shot,.store,.chapter,.download,.foot,.dl-card,.visual .float,.brand img,.theme-toggle{transition:none}}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}body,.nav,.card,.shot,.store,.chapter,.download,.foot,.dl-card,.visual .float,.brand img{transition:none}}
 
 /* ---------- 响应式 ---------- */
 @media (max-width:1000px){
@@ -419,7 +359,6 @@ a.store:hover{transform:translateY(-3px);box-shadow:0 18px 30px -18px oklch(25% 
   .vgrid{grid-template-columns:1fr;gap:40px}
   .foot .cols{grid-template-columns:1fr 1fr}
   .foot .about{grid-column:1/-1}
-  .nav-links{gap:16px}
   .nav-links a:not(.btn){display:none}
   .dl-grid{grid-template-columns:1fr;max-width:480px}
 }
@@ -454,7 +393,6 @@ a.store:hover{transform:translateY(-3px);box-shadow:0 18px 30px -18px oklch(25% 
       <a href="#cicibuwang">词词不忘</a>
       <a href="#shici">爱记古诗词</a>
       <a href="#values">理念</a>
-      <button class="theme-toggle" id="themeToggle" type="button" aria-label="切换到黑暗模式" aria-pressed="false" title="黑暗模式"><svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5 5l1.4 1.4M17.6 17.6L19 19M19 5l-1.4 1.4M6.4 17.6L5 19"/></svg></button>
       <a class="btn btn--dark" href="#download">下载</a>
     </nav>
   </div>
@@ -942,43 +880,6 @@ a.store:hover{transform:translateY(-3px);box-shadow:0 18px 30px -18px oklch(25% 
     }
   },true);
   document.addEventListener('keydown',function(e){if(e.key==='Escape')hide()});
-})();
-</script>
-<script>
-/* 黑暗模式切换：点按钮手动切换并记住选择；没手动选过时跟随系统变化；
-   另一个标签页里切换了，这里同步过来。 */
-(function(){
-  var btn=document.getElementById('themeToggle');
-  if(!btn)return;
-  var root=document.documentElement;
-  var mq=window.matchMedia?matchMedia('(prefers-color-scheme: dark)'):null;
-  function stored(){
-    try{var t=localStorage.getItem('yqaj-theme');return (t==='light'||t==='dark')?t:null}catch(e){return null}
-  }
-  function apply(t,save){
-    root.dataset.theme=t;
-    root.style.colorScheme=t;
-    var c=(t==='dark')?'#171310':'#fbf8f2';
-    var metas=document.querySelectorAll('meta[name="theme-color"]');
-    for(var i=0;i<metas.length;i++)metas[i].setAttribute('content',c);
-    var dark=(t==='dark');
-    btn.setAttribute('aria-pressed',dark?'true':'false');
-    btn.setAttribute('aria-label',dark?'切换到浅色模式':'切换到黑暗模式');
-    btn.title=dark?'浅色模式':'黑暗模式';
-    if(save){try{localStorage.setItem('yqaj-theme',t)}catch(e){}}
-  }
-  apply(root.dataset.theme==='dark'?'dark':'light',false); /* 同步按钮的无障碍状态 */
-  btn.addEventListener('click',function(){
-    apply(root.dataset.theme==='dark'?'light':'dark',true);
-  });
-  if(mq){
-    var onSys=function(e){if(!stored())apply(e.matches?'dark':'light',false)};
-    if(mq.addEventListener)mq.addEventListener('change',onSys);
-    else if(mq.addListener)mq.addListener(onSys);
-  }
-  window.addEventListener('storage',function(e){
-    if(e.key==='yqaj-theme'&&(e.newValue==='light'||e.newValue==='dark'))apply(e.newValue,false);
-  });
 })();
 </script>
 </body>
