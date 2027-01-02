@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="飞镖旅行 App 技术支持：常见问题和联系方式。">
+<title>技术支持 · 飞镖旅行</title>
+<style>
+:root {
+  color-scheme: light dark;
+  --bg: #f3f4f8; --card: #ffffff; --ink: #11131a; --body: #4d5263; --line: #dcdfe8; --link: #1f45d6;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #0c0f1a; --card: #171b29; --ink: #eceef5; --body: #b0b6c8; --line: #2a3044; --link: #8ea6ff; }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--body);
+  font: 16px/1.8 -apple-system, "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", system-ui, sans-serif;
+  overflow-wrap: break-word;
+}
+main {
+  max-width: 720px; margin: 0 auto;
+  padding: 32px max(18px, env(safe-area-inset-right)) calc(48px + env(safe-area-inset-bottom)) max(18px, env(safe-area-inset-left));
+}
+h1, h2, h3, strong, th { color: var(--ink); }
+h1 { margin: 0; font-size: 26px; line-height: 1.35; }
+.meta { margin: 8px 0 18px; font-size: 14px; line-height: 1.6; }
+h2 { margin: 34px 0 10px; padding-top: 24px; border-top: 1px solid var(--line); font-size: 19px; line-height: 1.45; }
+h3 { margin: 22px 0 6px; font-size: 16px; line-height: 1.5; }
+p { margin: 10px 0; }
+ul { margin: 8px 0; padding-left: 1.25em; }
+li { margin: 6px 0; }
+a { color: var(--link); }
+.brief, .perm { background: var(--card); border: 1px solid var(--line); border-radius: 14px; }
+.brief { padding: 14px 18px; }
+.brief p { margin: 0; font-weight: 600; color: var(--ink); }
+.perm { margin: 12px 0; padding: 4px 18px; }
+.perm dl { margin: 0; }
+.perm div { padding: 12px 0; }
+.perm div + div { border-top: 1px solid var(--line); }
+.perm dt { font-weight: 600; color: var(--ink); }
+.perm dd { margin: 2px 0 0; }
+.contact { margin: 6px 0 0 !important; font-weight: 400 !important; color: var(--body) !important; }
+.lang { float: right; margin: 6px 0 0 12px; font-size: 15px; line-height: 1.6; }
+.lang a { display: inline-block; padding: 4px 0; }
+main + main { border-top: 1px solid var(--line); }
+/* 选好语言后只显示一版 */
+html[data-show="zh"] #en, html[data-show="en"] #zh { display: none; }
+html[data-show] main { border-top: 0; }
+</style>
+<script>
+// 显示哪一版：先看网址里的 ?lang=，没有就看浏览器的语言。中文（简体、繁体）显示中文版，其他显示英文版
+function showLang(to) {
+  var root = document.documentElement
+  root.setAttribute('data-show', to)
+  root.lang = to === 'zh' ? 'zh-Hans' : 'en'
+  document.title = to === 'zh' ? '技术支持 · 飞镖旅行' : 'Support · Dart Travel'
+}
+(function () {
+  var m = /[?&]lang=([\w-]+)/.exec(location.search)
+  var lang = m ? m[1] : (navigator.languages && navigator.languages[0]) || navigator.language || 'zh'
+  showLang(/^zh/i.test(lang) ? 'zh' : 'en')
+})()
+</script>
+</head>
+<body>
+<main id="zh" lang="zh-Hans">
+<nav class="lang"><a href="#en" data-to="en" lang="en">English</a></nav>
+<h1>飞镖旅行技术支持</h1>
+<p class="meta">适用于飞镖旅行（英文名 Dart Travel）</p>
+
+<div class="brief">
+  <p>联系我们</p>
+  <p class="contact">邮箱：<a href="mailto:ming@woabc.com">ming@woabc.com</a><br>我们会在 15 个工作日内答复。</p>
+</div>
+<p>遇到问题，可以先看看下面有没有答案。发邮件时，请写上手机型号、系统版本和问题出现的经过，最好附一张截图。</p>
+
+<h2>掷镖</h2>
+<h3>怎么掷飞镖？</h3>
+<p>在首页按住底部的圆钮蓄力，松手就掷出去。也可以直接点地球上的一个地方，飞镖会落到离它最近的城市。</p>
+<h3>怎么只在一个国家里掷？</h3>
+<p>在“我的护照”右上角打开设定，点“掷镖范围”，选一个国家。选好以后，首页上可以随时在“全球”、这个国家和它以外的地方之间切换。城市少于 3 座的国家没有单独列出。</p>
+<h3>怎么只在想去的城市里掷？</h3>
+<p>先在城市页点“想去”，首页的范围里就会多出“想去”，选它就只会落在这些城市。</p>
+<h3>为什么老是落到同一座城市？</h3>
+<p>范围里的城市少时，容易落到重复的。可以在设定里打开“随机时避开掷中过的城市”和“随机时避开真实去过的城市”。</p>
+<h3>今日一镖几点换新的城市？</h3>
+<p>每天北京时间零点。所有人当天都落在同一座城市，和你选的掷镖范围无关。如果你和朋友落在不同的城市，请都把 App 更新到最新版再看。</p>
+<h2>护照和记录</h2>
+<h3>掷中的城市为什么没有进护照？</h3>
+<p>掷中以后要点“去这座城市”，打开城市页，才会记进足迹。</p>
+<h3>标错了怎么取消？</h3>
+<p>在城市页再点一次最爱、想去或去过。收藏的景点，再点一次心形。</p>
+<h3>换手机以后，记录还在吗？</h3>
+<p>App 没有账号，也不会把记录传到我们的服务器，所以我们没法替你找回。用 iCloud 备份恢复新手机，或用苹果的“快速开始”把旧手机的数据传过去，记录一般会跟着过去。换之前请先别删旧手机上的 App。</p>
+<h3>怎么清空记录？</h3>
+<p>在设定的“数据”里，可以清空足迹，也可以清空最爱、想去和去过。清空后不能恢复。今日一镖和猜城市的记录，只有删除 App 才会清掉。</p>
+<h2>照片和地图</h2>
+<h3>照片显示不出来怎么办？</h3>
+<p>照片要联网下载，看过的会存在手机里。请先看看手机有没有网络，再换个网络试试，比如从 Wi-Fi 换成蜂窝数据。还不行，就在设定里点“清除图片缓存”，然后重新打开 App。</p>
+<h3>为什么有的景点显示地图，没有照片？</h3>
+<p>有些景点我们没有找到可以使用的照片，就改为显示它在地图上的位置。地图上画的是圆圈时，表示只知道大概的位置。</p>
+<h3>没有网络能用吗？</h3>
+<p>能。掷镖、城市和景点的介绍、你的护照都可以用。没下载过的照片和地图要联网才显示。</p>
+<h3>怎么导航到景点？</h3>
+<p>在城市页点“在地图上看”，再点景点标注左边的箭头，选一个地图 App。如果提示没有打开，请先到 App Store 安装那个地图 App。</p>
+<h2>海报</h2>
+<h3>海报存不进相册怎么办？</h3>
+<p>到手机的“设置”里找到飞镖旅行，打开“添加照片”的权限，再试一次。也可以点“分享”，选“存储图像”。</p>
+<h2>其他</h2>
+<h3>怎么换界面语言？</h3>
+<p>在设定的“语言”里，可以选跟随系统、简体中文、繁體中文或 English。</p>
+<h3>没有声音或震动？</h3>
+<p>先看看设定里的“音效”和“震动”有没有打开，再看看手机是不是开了静音，或音量调得太低。</p>
+<h3>介绍写错了，或者照片不对？</h3>
+<p>请发邮件告诉我们城市和景点的名字，以及哪里不对。介绍只作参考，开放时间、票价和交通请以当地最新公布的为准。</p>
+
+<h2>隐私</h2>
+<p>飞镖旅行不需要账号，没有广告，记录只保存在你的手机上。详见<a href="privacy-fblx.html?lang=zh-Hans">隐私政策</a>。</p>
+</main>
+
+<main id="en" lang="en">
+<nav class="lang"><a href="#zh" data-to="zh" lang="zh-Hans">中文</a></nav>
+<h1>Dart Travel Support</h1>
+<p class="meta">For Dart Travel (Chinese name 飞镖旅行)</p>
+
+<div class="brief">
+  <p>Contact us</p>
+  <p class="contact">Email: <a href="mailto:ming@woabc.com">ming@woabc.com</a><br>We will reply within 15 working days.</p>
+</div>
+<p>Your question may already be answered below. When you email us, please include your phone model, system version and what happened, with a screenshot if you can.</p>
+
+<h2>Throwing</h2>
+<h3>How do I throw a dart?</h3>
+<p>On the home screen, hold the round button at the bottom to charge, then release. You can also tap any place on the globe, and the dart goes to the nearest city.</p>
+<h3>How do I throw inside one country only?</h3>
+<p>Open “My passport”, tap the settings icon at the top right, then “Where to throw”, and pick a country. After that you can switch on the home screen between the whole world, that country and everywhere outside it. Countries with fewer than 3 cities are not listed.</p>
+<h3>How do I throw only at places on my wish list?</h3>
+<p>Tap “Want to go” on a city page. “Wish list” then appears among the ranges on the home screen. Choose it and the dart lands only on those cities.</p>
+<h3>Why do I keep landing on the same cities?</h3>
+<p>This happens more often when the range has few cities. In Settings, turn on “Skip cities you’ve landed on” and “Skip cities you’ve really been to”.</p>
+<h3>When does the daily dart change?</h3>
+<p>At midnight Beijing time (UTC+8). Everyone lands on the same city that day, whatever range you have chosen. If you and a friend land on different cities, please both update the App to the latest version.</p>
+<h2>Passport and records</h2>
+<h3>Why isn’t a city I landed on in my passport?</h3>
+<p>After landing, tap “Visit this city”. A city is added to your trips when you open its page.</p>
+<h3>How do I undo a mark?</h3>
+<p>Tap favorite, “Want to go” or “Been there” again on the city page. For a saved sight, tap the heart again.</p>
+<h3>Will I keep my records on a new phone?</h3>
+<p>The App has no accounts and does not upload your records to us, so we cannot restore them for you. If you restore the new phone from an iCloud backup, or move your data over with Apple’s Quick Start, your records normally come along. Please don’t delete the App from the old phone before you move.</p>
+<h3>How do I clear my records?</h3>
+<p>Under “Data” in Settings, you can clear your trips, and clear favorites, wish list and visited places. This cannot be undone. Daily dart and Guess the city records are removed only when you delete the App.</p>
+<h2>Photos and maps</h2>
+<h3>What if photos don’t load?</h3>
+<p>Photos are downloaded from the internet, and the ones you have seen are kept on your phone. Check your connection, then try another network, for example mobile data instead of Wi-Fi. If that doesn’t help, tap “Clear image cache” in Settings and reopen the App.</p>
+<h3>Why do some sights show a map instead of a photo?</h3>
+<p>We could not find a photo we may use for those sights, so the App shows where they are on the map. A circle means that only the approximate location is known.</p>
+<h3>Does the App work offline?</h3>
+<p>Yes. Throwing, city and sight descriptions and your passport all work. Maps, and photos you haven’t downloaded yet, need a connection.</p>
+<h3>How do I get directions to a sight?</h3>
+<p>On the city page, tap “See … sights on the map”, then tap the arrow on the left of a pin and choose a map app. If it doesn’t open, install that map app from the App Store first.</p>
+<h2>Posters</h2>
+<h3>What if a poster can’t be saved to Photos?</h3>
+<p>In your phone’s Settings, find Dart Travel and allow “Add Photos Only”, then try again. You can also tap “Share” and choose “Save Image”.</p>
+<h2>Other questions</h2>
+<h3>How do I change the language?</h3>
+<p>Under “Language” in Settings, choose Same as phone, 简体中文, 繁體中文 or English.</p>
+<h3>Why is there no sound or vibration?</h3>
+<p>Check that “Sound” and “Vibration” are on in Settings, then check whether the phone is muted or the volume is too low.</p>
+<h3>What if a description or photo is wrong?</h3>
+<p>Please email us the names of the city and the sight, and what is wrong. Descriptions are for reference only. For opening hours, prices and transport, please rely on the latest official information.</p>
+
+<h2>Privacy</h2>
+<p>Dart Travel needs no account, has no ads, and keeps your records only on your phone. See the <a href="privacy-fblx.html?lang=en">privacy policy</a>.</p>
+</main>
+<script>
+// 点页面右上角换语言；脚本没运行时两版都显示，链接跳到另一版
+document.addEventListener('click', function (e) {
+  var a = e.target.closest ? e.target.closest('a[data-to]') : null
+  if (!a) return
+  e.preventDefault()
+  showLang(a.getAttribute('data-to'))
+  try { history.replaceState(null, '', '?lang=' + (a.getAttribute('data-to') === 'zh' ? 'zh-Hans' : 'en')) } catch (err) {}
+  scrollTo(0, 0)
+})
+</script>
+</body>
+</html>
