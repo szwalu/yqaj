@@ -13,6 +13,8 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <style>
 @font-face{font-family:'Noto Sans SC';font-weight:400;font-style:normal;font-display:swap;src:url('fonts/noto-sans-sc-400-v2.woff2') format('woff2')}
+/* 字体文件里没有“海”字，单独内嵌 */
+@font-face{font-family:'Noto Sans SC';font-weight:400;font-style:normal;font-display:swap;unicode-range:U+6D77;src:url(data:font/woff2;base64,d09GMgABAAAAAAX8ABIAAAAADPgAAAWdAAIBBgAAAAAAAAAAAAAAAAAAAAAAAAAAGYFkGyAcQgZgP1NUQVQuADQRCAqCcIJSATYCJAMGCwYABCAFjmYHIAwHFyQYBhuYCxHVpHOQ/Fgwz59RH2DcONGEK0E84Uk/b7NNEZyo9CTqC0Em3MAs4sgTuN0sXfUQJR3d8RJGyHecaW2tPSa5ZrTk979fy7No/LQl2iBxD6nR2p/Vx/1S95xBo7h37ZQk1sSTlmTWCY0QC5gT1/qmMwvlOELJxF4kgmDTEYCWaMzSZSvXJn2rAT07U7BdzzadKNi+RdcOpO/UomsL0ndu0bsrBTEBUGiSk5bMLMcEwEBjE5uETMXwdzIYwyhLX8QfjyY+ukOrti2jzd+7Q+s23Xp269KVWVpO8lrJSZ1NZuyao5h+fMHhIIDQHwEiJCU58jkqhAbwfQCQLC+OpyglZ0rOlJwpOefKCSAO18ZTmU4A1ERVH6hU/JY0JbeUAWUpYg4B9IiWLlkNr0u/64M1uvvjQY+XlIAAqBTqCZASE0EIIUBcBEiK6teufW8RQGEACiXTQR0GQAEGEBfD83BNSkCjEejSz/cLITMnIgBGmu8TAxAUABqwgb7AKoiIWtsOhXRsOSkiwU7W8tvBpJFl93aqU2TDnUwFF96tXeRAcbeNdxvGwK3jYNeO7Cw5qM72/i2Kzl27Nv6xe+sW1ojZw7kdnyLu/N1pV9/NP3dp/D13rEnrEsy7F21br2upNXeupPPWXr1bv5JyJXm1wbbWZJ4q273+U1kX5SrXKebY2GNi9h9ccWmcAbHGxhw9N/Wmd17x4LE/S3gFD25MWLpU4muJS5WZ/sMsYyZsNj06fdnktWXWNl2YJZrFeGWWj12lwACvY8Y2w4bOzle8ZZ7uUx+VxYlpBqbb592hsctee+m2iJYml7tqSitPXCfQflPMUu5g65SefO/VysfR1LtT7E+xNpquZtxRl1/2TLEhRZvbfCqQs1PO/gXnx83aM1vXpgB4CKDELD9wV45mMYr+FjKM9wCPt6ddB/Bs5r57/8b/573VPRgTMFEACOjx/z8Ha78g878HKyDER4vxntZkRgClylPbdxx3VEzOYiA6DCyGKgsJWcwKl91s4HGSNRlFcYCOkplN0spsDjJX9nOIiKrKYZmt6nNEIsZntsirf2dHUgcys0tes3J+IuKawy8sgm3OJiNinkdQUVJW83ozFXdd6PGJAwYPQkrlOoqKLklVAcn+ogKPSBU9egEXhgrBHnOYdcZ8MCYyCtZIisG9N+LE8rB7BWtCCXhDMg68GdhjgZMEsSoKSkpqXk1VdPUM9W10IbGb3OZ4dRMjzYU7PoNQx+ifD2yEMHgSc76nlFsXlJW1XPEUifFgdcSuGGXqWVZDfd0lVeWj7VIwbm8CyiI+Jhp7J8x1HNEcIwOEDfRBJjI+9W8UuQj24IyvSFggflKFpwIZFcZjZoHzcfduREzA2sybqZlfHxZ60GH1G3Y53Kg68CBGMuQFHIicSIkjAXfA8DERsEgu5Dzqgi1ykoChApjqEjQt65WR3QdPWIzFWB24qe+cSBge0n0LGtIlQtGDFCzCCNSRuXKB277r8tXXh1bvPH+Nc71P1OcF0lmIVzeLrhKAuZ61CfyakwnPigp/LgZDK2Hx6bR45/89833tgUCRQEuyBEsxHFUaK5TO0QhenVsQSg6SHOfREAUSmIilRtdf4yYXhIoI8yhohjWGDG0WngnuuI2CcIQNQHC02jcGRZSoOCtzydAIx/KdYuKo9bQyLiOluDVM9bzfjtrYm0Gc6e87tZq8W+/YqAnNlvFsW6rH/QwacD0rerdjttvB8DZTVV0Mi61GF7NKmK5bWTGzZ9q1t9ebmSXYyOWj4LOXEHoZcw+ismQ+1I1mj94bNpwRMyNG79Cgs/bsqs2qAxa57q6Ot16QW6gFDnhkgbACRRtjS55Tdht/v8v5woyN/AH/AeCPIrc/8e/cL/6Y7XoKEtPfX/+3sfb7+f9rZHX3Bzna7UJZBgA=) format('woff2')}
 @font-face{font-family:'Noto Sans SC';font-weight:500;font-style:normal;font-display:swap;src:url('fonts/noto-sans-sc-500-v2.woff2') format('woff2')}
 @font-face{font-family:'Noto Serif SC';font-weight:600;font-style:normal;font-display:swap;src:url('fonts/noto-serif-sc-600-v2.woff2') format('woff2')}
 @font-face{font-family:'Ma Shan Zheng';font-weight:400;font-style:normal;font-display:swap;src:url('fonts/ma-shan-zheng-400.woff2') format('woff2')}
@@ -336,7 +338,8 @@ body:not(.no-js) .kicker i{opacity:0} /* 先藏起，等小人落到该位置时
 .dl-card{display:flex;flex-direction:column;gap:12px;padding:28px 24px 24px;border-radius:30px;background:var(--surface-2);border:1px solid var(--card-line);color:var(--ink)}
 .dl-card--wide{grid-column:1/-1;flex-direction:row;align-items:center;justify-content:space-between;padding:22px 24px}
 .dl-card--wide .dl-head{margin-bottom:0}
-.dl-card--wide .store{width:330px}
+.dl-card--wide .dl-head{margin-right:auto}
+.dl-card--wide .store{flex:0 1 330px}
 .dl-head{display:flex;align-items:center;gap:16px;margin-bottom:10px;padding:0 4px}
 .dl-head .appicon{--s:64px}
 .dl-head h3{font-family:var(--serif);font-weight:600;font-size:24px;line-height:1.3}
@@ -374,6 +377,15 @@ a.store:hover{transform:translateY(-3px);box-shadow:0 18px 30px -18px oklch(25% 
 @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}body,.nav,.card,.shot,.store,.chapter,.download,.foot,.dl-card,.visual .float,.brand img{transition:none}}
 
 /* ---------- 响应式 ---------- */
+@media (max-width:1120px){
+  .dl-grid{grid-template-columns:1fr;max-width:480px}
+  .visual .float--stamp{width:88px;height:88px;bottom:16%}
+  .float--stamp b{font-size:21px}
+  .float--stamp span{font-size:11px}
+  .dl-card--wide{flex-direction:column;align-items:stretch;padding:28px 24px 24px}
+  .dl-card--wide .dl-head{margin-bottom:10px}
+  .dl-card--wide .store{flex:none}
+}
 @media (max-width:1000px){
   .wrap{padding:0 28px}
   .cards,.cards--two{grid-template-columns:1fr}
@@ -387,13 +399,6 @@ a.store:hover{transform:translateY(-3px);box-shadow:0 18px 30px -18px oklch(25% 
   .foot .cols{grid-template-columns:1fr 1fr}
   .foot .about{grid-column:1/-1}
   .nav-links a:not(.btn){display:none}
-  .dl-grid{grid-template-columns:1fr;max-width:480px}
-  .visual .float--stamp{width:88px;height:88px;bottom:16%}
-  .float--stamp b{font-size:21px}
-  .float--stamp span{font-size:11px}
-  .dl-card--wide{flex-direction:column;align-items:stretch;padding:28px 24px 24px}
-  .dl-card--wide .dl-head{margin-bottom:10px}
-  .dl-card--wide .store{width:auto}
 }
 @media (max-width:620px){
   .wrap{padding:0 22px}
@@ -676,6 +681,7 @@ a.store:hover{transform:translateY(-3px);box-shadow:0 18px 30px -18px oklch(25% 
         </ul>
         <div class="cta-row rv" style="--d:.26s">
           <span class="chip-soon">App Store 即将上架</span>
+          <span class="chip-soon">Android 即将上架</span>
         </div>
       </div>
 
@@ -687,7 +693,7 @@ a.store:hover{transform:translateY(-3px);box-shadow:0 18px 30px -18px oklch(25% 
   </div>
 </section>
 
-<!-- ============ 05 漫听（只介绍，不放下载） ============ -->
+<!-- ============ 05 漫听（只介绍，不放下载链接） ============ -->
 <section class="chapter t-tune" id="manting">
   <div class="wrap">
     <div class="grid">
@@ -704,6 +710,9 @@ a.store:hover{transform:translateY(-3px);box-shadow:0 18px 30px -18px oklch(25% 
           <li><h4>听歌识曲</h4><p>电台里放到喜欢的歌，当场认出歌名，不需要麦克风。</p></li>
           <li><h4>睡眠定时</h4><p>听着远方的声音入睡，到点自己停下来。</p></li>
         </ul>
+        <div class="cta-row rv" style="--d:.24s">
+          <span class="chip-soon">请在海外区 App Store 搜索下载</span>
+        </div>
       </div>
 
       <div class="visual rv" style="--d:.1s">
@@ -764,6 +773,7 @@ a.store:hover{transform:translateY(-3px);box-shadow:0 18px 30px -18px oklch(25% 
     <article class="dl-card dl-card--wide rv">
       <div class="dl-head"><span class="appicon"><img src="logo-feibiao.png" alt=""></span><div><h3>飞镖旅行</h3><p>掷一镖，记一城</p></div></div>
       <div class="store is-soon"><span class="si si--ios"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 12.6c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9-.7 0-1.8-.8-3-.8-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.2.9-1.3 1.3-2.5 1.3-2.6 0 0-2.500-1-2.500-3.900zM14.100 5.700c.6-.8 1.100-1.800.9-2.900-.9 0-2 .6-2.700 1.400-.6.700-1.100 1.800-1 2.800 1 .1 2-.5 2.800-1.300z"/></svg></span><span class="st"><b>App Store</b><small>正在等待上架</small></span><span class="go go--off">即将上架</span></div>
+      <div class="store is-soon"><span class="si si--and"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 10a6 6 0 0112 0z"/><circle cx="9.500" cy="7.200" r=".9" fill="var(--tile)"/><circle cx="14.500" cy="7.200" r=".9" fill="var(--tile)"/><path d="M8.500 3.300L7.400 1.800M15.500 3.300l1.100-1.500" stroke="currentColor" stroke-width="1.300" stroke-linecap="round" fill="none"/><rect x="6" y="11" width="12" height="7.500" rx="1.600"/><rect x="3" y="11" width="2.200" height="6" rx="1.100"/><rect x="18.800" y="11" width="2.200" height="6" rx="1.100"/><rect x="8.800" y="17" width="2.200" height="5" rx="1.100"/><rect x="13" y="17" width="2.200" height="5" rx="1.100"/></svg></span><span class="st"><b>Android</b><small>正在等待上架</small></span><span class="go go--off">即将上架</span></div>
     </article>
     </div>
   </div>
