@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>一起爱记 YQAJ — 记生活，记单词，记古诗</title>
-<meta name="description" content="一起爱记 YQAJ，做三件认真的小工具：鸡毛蒜皮（日记 + 记账）、词词不忘（背单词）、爱记古诗词（全家一起背古诗）。">
+<title>一起爱记 YQAJ — 记生活，记单词，记古诗，记远方</title>
+<meta name="description" content="一起爱记 YQAJ，做五件认真的小工具：鸡毛蒜皮（日记 + 记账）、词词不忘（背单词）、爱记古诗词（全家一起背古诗）、飞镖旅行（掷一镖，记一城）、漫听（听一台，记一城）。">
 <link rel="canonical" href="https://yqaj.com/">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#fbf8f2">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#171310">
@@ -12,9 +12,9 @@
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <style>
-@font-face{font-family:'Noto Sans SC';font-weight:400;font-style:normal;font-display:swap;src:url('fonts/noto-sans-sc-400.woff2') format('woff2')}
-@font-face{font-family:'Noto Sans SC';font-weight:500;font-style:normal;font-display:swap;src:url('fonts/noto-sans-sc-500.woff2') format('woff2')}
-@font-face{font-family:'Noto Serif SC';font-weight:600;font-style:normal;font-display:swap;src:url('fonts/noto-serif-sc-600.woff2') format('woff2')}
+@font-face{font-family:'Noto Sans SC';font-weight:400;font-style:normal;font-display:swap;src:url('fonts/noto-sans-sc-400-v2.woff2') format('woff2')}
+@font-face{font-family:'Noto Sans SC';font-weight:500;font-style:normal;font-display:swap;src:url('fonts/noto-sans-sc-500-v2.woff2') format('woff2')}
+@font-face{font-family:'Noto Serif SC';font-weight:600;font-style:normal;font-display:swap;src:url('fonts/noto-serif-sc-600-v2.woff2') format('woff2')}
 @font-face{font-family:'Ma Shan Zheng';font-weight:400;font-style:normal;font-display:swap;src:url('fonts/ma-shan-zheng-400.woff2') format('woff2')}
 
 *{box-sizing:border-box}
@@ -53,15 +53,19 @@
   --jmsp-a-dark:oklch(50% .14 45);--jmsp-a-em:#E36B1F;--jmsp-tint:oklch(95.5% .03 58);--jmsp-tint-2:oklch(91% .055 55);
   --word-a-dark:oklch(42% .15 262);--word-a-em:oklch(56% .17 262);--word-tint:oklch(96% .02 250);--word-tint-2:oklch(90.5% .05 250);
   --poem-a-dark:oklch(40% .14 30);--poem-a-em:oklch(50% .16 30);--poem-tint:oklch(93.8% .034 72);--poem-tint-2:oklch(89% .05 62);
+  --dart-a-dark:oklch(40% .15 282);--dart-a-em:oklch(52% .18 282);--dart-tint:oklch(95.5% .02 285);--dart-tint-2:oklch(89.5% .05 285);
+  --tune-a-dark:oklch(40% .08 215);--tune-a-em:oklch(50% .1 215);--tune-tint:oklch(95.5% .02 205);--tune-tint-2:oklch(89% .045 205);
   --sans:'Noto Sans SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',system-ui,sans-serif;
   --serif:'Noto Serif SC','Songti SC','Source Han Serif SC','STSong',serif;
   --hand:'Ma Shan Zheng','Kaiti SC','STKaiti',cursive;
   --max:1200px;
 }
-/* 三款应用各自的主题色 */
+/* 各款应用的主题色 */
 .t-jmsp{--a:#E36B1F;--a-dark:var(--jmsp-a-dark);--a-em:var(--jmsp-a-em);--tint:var(--jmsp-tint);--tint-2:var(--jmsp-tint-2)}
 .t-word{--a:oklch(56% .17 262);--a-dark:var(--word-a-dark);--a-em:var(--word-a-em);--tint:var(--word-tint);--tint-2:var(--word-tint-2)}
 .t-poem{--a:oklch(50% .16 30);--a-dark:var(--poem-a-dark);--a-em:var(--poem-a-em);--tint:var(--poem-tint);--tint-2:var(--poem-tint-2)}
+.t-dart{--a:oklch(52% .18 282);--a-dark:var(--dart-a-dark);--a-em:var(--dart-a-em);--tint:var(--dart-tint);--tint-2:var(--dart-tint-2)}
+.t-tune{--a:oklch(50% .1 215);--a-dark:var(--tune-a-dark);--a-em:var(--tune-a-em);--tint:var(--tune-tint);--tint-2:var(--tune-tint-2)}
 
 /* ---------- 黑暗模式 ----------
    暖炭底（与浅色的暖纸同色系），三款应用的底色压暗但保留各自色相；
@@ -103,6 +107,8 @@
     --jmsp-a-dark:oklch(76% .13 52);--jmsp-a-em:oklch(74% .15 50);--jmsp-tint:oklch(24.5% .035 55);--jmsp-tint-2:oklch(31% .05 55);
     --word-a-dark:oklch(78% .11 262);--word-a-em:oklch(74% .13 262);--word-tint:oklch(23.5% .04 262);--word-tint-2:oklch(30% .06 262);
     --poem-a-dark:oklch(76% .12 32);--poem-a-em:oklch(72% .14 32);--poem-tint:oklch(24.5% .04 38);--poem-tint-2:oklch(31% .055 42);
+    --dart-a-dark:oklch(79% .1 285);--dart-a-em:oklch(75% .13 285);--dart-tint:oklch(23.5% .04 285);--dart-tint-2:oklch(30.5% .065 285);
+    --tune-a-dark:oklch(79% .08 210);--tune-a-em:oklch(75% .1 210);--tune-tint:oklch(23.5% .03 215);--tune-tint-2:oklch(30% .045 215);
   }
 }
 
@@ -195,6 +201,8 @@ body:not(.no-js) .kicker i{opacity:0} /* 先藏起，等小人落到该位置时
 .stage .phone[data-pos=c]{z-index:2;cursor:default;transform:translate(-50%,8%)}
 .stage .phone[data-pos=l]{z-index:1;transform:translate(calc(-50% - var(--pw)*.8),14%) scale(.74)}
 .stage .phone[data-pos=r]{z-index:1;transform:translate(calc(-50% + var(--pw)*.8),14%) scale(.74)}
+.stage .phone[data-pos=ll]{z-index:0;transform:translate(calc(-50% - var(--pw)*1.4),18%) scale(.56)}
+.stage .phone[data-pos=rr]{z-index:0;transform:translate(calc(-50% + var(--pw)*1.4),18%) scale(.56)}
 .stage .phone:focus-visible{outline:2px solid var(--accent-text);outline-offset:4px}
 .hero-apps a.on{color:var(--ink);font-weight:500}
 .hero-apps a .appicon{transition:transform .3s,box-shadow .3s}
@@ -214,10 +222,15 @@ body:not(.no-js) .kicker i{opacity:0} /* 先藏起，等小人落到该位置时
 .eyebrow::before{content:"";width:22px;height:1px;background:currentColor}
 .h2{font-family:var(--serif);font-weight:600;font-size:clamp(30px,4.2vw,52px);line-height:1.28;letter-spacing:.01em}
 
-/* ---------- 三应用总览 ---------- */
+/* ---------- 应用总览 ---------- */
 .overview{padding:140px 0 120px}
 .overview .section-head .h2{margin-top:18px}
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.cards-label{display:flex;align-items:baseline;gap:14px;margin:0 0 22px;font-size:14.5px;color:var(--ink-2)}
+.cards-label b{font-family:var(--serif);font-weight:600;font-size:22px;color:var(--ink)}
+.cards+.cards-label{margin-top:56px}
+.cards--two{grid-template-columns:repeat(2,1fr)}
+.cards--two .card{min-height:360px}
 .card{position:relative;display:flex;flex-direction:column;min-height:430px;padding:40px 36px 36px;border-radius:32px;background:var(--tint);border:1px solid var(--card-line);overflow:hidden;transition:transform .45s cubic-bezier(.2,.7,.2,1),box-shadow .45s,background-color .35s ease,border-color .35s ease}
 .card:hover{transform:translateY(-8px);box-shadow:0 36px 60px -34px oklch(25% .04 50/.45)}
 .card::after{content:"";position:absolute;right:-70px;bottom:-70px;width:240px;height:240px;border-radius:50%;background:var(--tint-2);opacity:.7;transition:transform .6s}
@@ -278,6 +291,16 @@ body:not(.no-js) .kicker i{opacity:0} /* 先藏起，等小人落到该位置时
 .chapter.t-poem::before{content:"诗";position:absolute;right:-2%;top:8%;font-family:var(--serif);font-weight:600;font-size:clamp(260px,34vw,500px);line-height:1;color:var(--a-em);opacity:var(--watermark);pointer-events:none}
 .visual .float--seal{left:6%;top:14%;width:76px;height:76px;padding:0;border-radius:12px;background:var(--a);color:#fff;display:grid;place-items:center;font-family:var(--serif);font-weight:600;font-size:46px;transform:rotate(-6deg)}
 
+/* 飞镖旅行：护照印章 */
+.visual .float--stamp{right:2%;bottom:17%;width:104px;height:104px;padding:0;border-radius:50%;background:var(--surface);border:2.5px solid #E0492F;color:#E0492F;display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(10deg);outline:1px solid #E0492F;outline-offset:-9px}
+.float--stamp b{font-family:var(--serif);font-weight:600;font-size:25px;line-height:1.3}
+.float--stamp span{font-size:12.5px;letter-spacing:.12em;line-height:1.4}
+/* 漫听：足迹 */
+.visual .float--trip{left:-2%;bottom:16%;display:flex;align-items:center;gap:14px;font-size:15px;line-height:1.4}
+.float--trip i{width:12px;height:12px;border-radius:50%;background:#DA832B;box-shadow:0 0 0 6px #DA832B33}
+.float--trip small{display:block;font-size:12.5px;color:var(--ink-3)}
+.visual .credit{position:absolute;left:0;right:0;bottom:-34px;text-align:center;font-size:12px;color:var(--ink-3)}
+
 /* 更多界面 */
 .gallery{margin-top:104px}
 .gallery h5{margin:0 0 24px;font-size:14px;font-weight:500;letter-spacing:.18em;color:var(--ink-3)}
@@ -311,6 +334,9 @@ body:not(.no-js) .kicker i{opacity:0} /* 先藏起，等小人落到该位置时
 .download .section-head p{margin-top:20px;color:oklch(78% .03 60);font-size:17px}
 .dl-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;max-width:1120px;margin:0 auto}
 .dl-card{display:flex;flex-direction:column;gap:12px;padding:28px 24px 24px;border-radius:30px;background:var(--surface-2);border:1px solid var(--card-line);color:var(--ink)}
+.dl-card--wide{grid-column:1/-1;flex-direction:row;align-items:center;justify-content:space-between;padding:22px 24px}
+.dl-card--wide .dl-head{margin-bottom:0}
+.dl-card--wide .store{width:330px}
 .dl-head{display:flex;align-items:center;gap:16px;margin-bottom:10px;padding:0 4px}
 .dl-head .appicon{--s:64px}
 .dl-head h3{font-family:var(--serif);font-weight:600;font-size:24px;line-height:1.3}
@@ -350,8 +376,8 @@ a.store:hover{transform:translateY(-3px);box-shadow:0 18px 30px -18px oklch(25% 
 /* ---------- 响应式 ---------- */
 @media (max-width:1000px){
   .wrap{padding:0 28px}
-  .cards{grid-template-columns:1fr}
-  .card{min-height:0}
+  .cards,.cards--two{grid-template-columns:1fr}
+  .card,.cards--two .card{min-height:0}
   .card .appicon{margin-bottom:24px}
   .chapter,.chapter.rev{padding:96px 0}
   .chapter .grid,.chapter.rev .grid{grid-template-columns:1fr;gap:56px}
@@ -362,6 +388,12 @@ a.store:hover{transform:translateY(-3px);box-shadow:0 18px 30px -18px oklch(25% 
   .foot .about{grid-column:1/-1}
   .nav-links a:not(.btn){display:none}
   .dl-grid{grid-template-columns:1fr;max-width:480px}
+  .visual .float--stamp{width:88px;height:88px;bottom:16%}
+  .float--stamp b{font-size:21px}
+  .float--stamp span{font-size:11px}
+  .dl-card--wide{flex-direction:column;align-items:stretch;padding:28px 24px 24px}
+  .dl-card--wide .dl-head{margin-bottom:10px}
+  .dl-card--wide .store{width:auto}
 }
 @media (max-width:620px){
   .wrap{padding:0 22px}
@@ -393,6 +425,8 @@ a.store:hover{transform:translateY(-3px);box-shadow:0 18px 30px -18px oklch(25% 
       <a href="#jmsp">鸡毛蒜皮</a>
       <a href="#cicibuwang">词词不忘</a>
       <a href="#shici">爱记古诗词</a>
+      <a href="#feibiao">飞镖旅行</a>
+      <a href="#manting">漫听</a>
       <a href="#values">理念</a>
       <a class="btn btn--dark" href="#download">下载</a>
     </nav>
@@ -406,7 +440,7 @@ a.store:hover{transform:translateY(-3px);box-shadow:0 18px 30px -18px oklch(25% 
   <div class="wrap">
     <p class="kicker rv" aria-label="Yi Qi Ai Ji，一起爱记"><span class="ks"><span class="syl"><span class="py">Y<i>i</i></span><span class="hz">一</span></span><b>·</b><span class="syl"><span class="py">Q<i>i</i></span><span class="hz">起</span></span><b>·</b><span class="syl"><span class="py">A<i>i</i></span><span class="hz">爱</span></span><b>·</b><span class="syl"><span class="py">J<i>i</i></span><span class="hz">记</span></span></span><span class="i-shadow" aria-hidden="true"></span><span class="i-actor" aria-hidden="true"><svg viewBox="0 0 34 54" width="34" height="54"><circle cx="17" cy="9" r="8" fill="#E36B1F"/><g class="i-eyes"><circle cx="14" cy="8.5" r="1.7" fill="#fff"/><circle cx="20" cy="8.5" r="1.7" fill="#fff"/></g><rect x="11" y="21" width="12" height="27" rx="6" fill="#E36B1F"/><ellipse cx="11" cy="50.5" rx="6.5" ry="3.2" fill="#3a2e24"/><ellipse cx="23" cy="50.5" rx="6.5" ry="3.2" fill="#3a2e24"/></svg></span></p>
     <h1 class="rv" style="--d:.08s">把值得记住的，<br>一起<em>记</em>下来。</h1>
-    <p class="sub rv" style="--d:.16s">我们做三件认真的小工具：记下生活里的每一天，记住每一个单词，记熟每一首古诗。简单、克制，只把一件事做好。</p>
+    <p class="sub rv" style="--d:.16s">我们做五件认真的小工具：记下生活里的每一天，记住每一个单词，记熟每一首古诗，也记下远方的一座座城市。简单、克制，只把一件事做好。</p>
     <div class="ctas rv" style="--d:.24s">
       <a class="btn btn--accent btn--xl" href="#download"><svg viewBox="0 0 24 24"><path d="M12 4v11m0 0l-5-5m5 5l5-5M5 20h14"/></svg>获取下载</a>
     </div>
@@ -414,23 +448,28 @@ a.store:hover{transform:translateY(-3px);box-shadow:0 18px 30px -18px oklch(25% 
       <a href="#jmsp" data-app="0" class="on"><span class="appicon" style="--s:28px"><img src="logo-jimaosuanpi.png" alt=""></span>鸡毛蒜皮</a>
       <a href="#cicibuwang" data-app="1"><span class="appicon" style="--s:28px"><img src="logo-cicibuwang.svg" alt="词词不忘"></span>词词不忘</a>
       <a href="#shici" data-app="2"><span class="appicon" style="--s:28px"><img src="logo-yiqi-shici.png" alt=""></span>爱记古诗词</a>
+      <a href="#feibiao" data-app="3"><span class="appicon" style="--s:28px"><img src="logo-feibiao.png" alt=""></span>飞镖旅行</a>
+      <a href="#manting" data-app="4"><span class="appicon" style="--s:28px"><img src="logo-manting.png" alt=""></span>漫听</a>
     </div>
 
-    <div class="stage rv" style="--d:.4s" id="stage" role="region" aria-roledescription="轮播" aria-label="三款应用首页预览" tabindex="0">
-      <div class="phone" data-pos="l" data-app="1" role="button" tabindex="0" aria-label="查看 词词不忘"><img src="shot-cicibuwang.jpg" alt="词词不忘 学习页面"></div>
+    <div class="stage rv" style="--d:.4s" id="stage" role="region" aria-roledescription="轮播" aria-label="五款应用首页预览" tabindex="0">
       <div class="phone" data-pos="c" data-app="0"><img src="shot-jmsp-home.jpg" alt="鸡毛蒜皮 首页"></div>
-      <div class="phone" data-pos="r" data-app="2" role="button" tabindex="0" aria-label="查看 爱记古诗词"><img src="shot-shici.jpg" alt="爱记古诗词 今日页面"></div>
+      <div class="phone" data-pos="r" data-app="1" role="button" tabindex="0" aria-label="查看 词词不忘"><img src="shot-cicibuwang.jpg" alt="词词不忘 学习页面"></div>
+      <div class="phone" data-pos="rr" data-app="2" role="button" tabindex="0" aria-label="查看 爱记古诗词"><img src="shot-shici.jpg" alt="爱记古诗词 今日页面"></div>
+      <div class="phone" data-pos="ll" data-app="3" role="button" tabindex="0" aria-label="查看 飞镖旅行"><img src="shot-feibiao.jpg" alt="飞镖旅行 首页"></div>
+      <div class="phone" data-pos="l" data-app="4" role="button" tabindex="0" aria-label="查看 漫听"><img src="shot-manting.jpg" alt="漫听 首页"></div>
     </div>
   </div>
 </section>
 
-<!-- ============ 三应用总览 ============ -->
+<!-- ============ 应用总览 ============ -->
 <section class="overview" id="products">
   <div class="wrap">
     <div class="section-head rv">
       <p class="eyebrow">我们的产品</p>
-      <h2 class="h2">三款小工具，各管一件事</h2>
+      <h2 class="h2">五款小工具，<span style="display:inline-block">记身边，也记远方</span></h2>
     </div>
+    <p class="cards-label rv"><b>记身边</b>日子、单词和诗</p>
     <div class="cards">
 
       <a class="card t-jmsp rv" href="#jmsp">
@@ -454,6 +493,27 @@ a.store:hover{transform:translateY(-3px);box-shadow:0 18px 30px -18px oklch(25% 
         <span class="tag">背古诗 · 亲子</span>
         <h3>爱记古诗词</h3>
         <p>全家一起背古诗。统编课本按册同步，背过的诗不再忘。</p>
+        <span class="more">了解更多 <i>→</i></span>
+      </a>
+
+    </div>
+    <p class="cards-label rv"><b>记远方</b>一个用飞镖，一个用耳朵</p>
+    <div class="cards cards--two">
+
+      <a class="card t-dart rv" href="#feibiao">
+        <span class="appicon"><img src="logo-feibiao.png" alt="飞镖旅行"></span>
+        <span class="state">即将上架</span>
+        <span class="tag">掷飞镖 · 看城市</span>
+        <h3>飞镖旅行</h3>
+        <p>掷一镖，记一城。不知道下一站去哪儿，就交给飞镖。每掷中一座城市，护照里多一个章。</p>
+        <span class="more">了解更多 <i>→</i></span>
+      </a>
+
+      <a class="card t-tune rv" href="#manting" style="--d:.1s">
+        <span class="appicon"><img src="logo-manting.png" alt="漫听"></span>
+        <span class="tag">听电台 · 看世界</span>
+        <h3>漫听</h3>
+        <p>听一台，记一城。换一站，就到了另一座城市；听过的地方，一座座记进旅程足迹。</p>
         <span class="more">了解更多 <i>→</i></span>
       </a>
 
@@ -592,6 +652,69 @@ a.store:hover{transform:translateY(-3px);box-shadow:0 18px 30px -18px oklch(25% 
   </div>
 </section>
 
+<!-- ============ 04 飞镖旅行 ============ -->
+<section class="chapter rev t-dart" id="feibiao">
+  <div class="wrap">
+    <div class="grid">
+      <div class="copy">
+        <div class="head rv">
+          <span class="appicon"><img src="logo-feibiao.png" alt=""></span>
+          <span class="eyebrow">下一站，交给飞镖</span>
+        </div>
+        <h2 class="rv" style="--d:.06s">掷一镖，<br><em>记一城</em>。</h2>
+        <p class="lead rv" style="--d:.12s">按住蓄力，松开手，一支飞镖划着弧线扎向旋转的地球。它落在哪座城市，你就去看哪座城市。掷中一座，护照里就多一个章；真实去过的地方，在地球上亮起来。</p>
+        <div class="stats rv" style="--d:.16s">
+          <div><b>3100+</b><span>座城市</span></div>
+          <div><b>220+</b><span>国家和地区</span></div>
+          <div><b>1.3 万</b><span>个景点</span></div>
+        </div>
+        <ul class="feats rv" style="--d:.2s">
+          <li><h4>越掷越厚的护照</h4><p>记着第几站、云游了多少公里。云游过的和真实去过的，分开记。</p></li>
+          <li><h4>三种玩法</h4><p>今日一镖、三连掷、猜城市，每天都有一个新地方。</p></li>
+          <li><h4>落地以后，有得看</h4><p>照片、来历、看什么、吃什么、什么季节去，景点可以左右滑着看。</p></li>
+          <li><h4>足迹只在你手机上</h4><p>不用注册，没有广告，不申请定位权限。没有网络也能掷镖、看介绍。</p></li>
+        </ul>
+        <div class="cta-row rv" style="--d:.26s">
+          <span class="chip-soon">App Store 即将上架</span>
+        </div>
+      </div>
+
+      <div class="visual rv" style="--d:.1s">
+        <div class="phone"><img src="shot-feibiao.jpg" alt="飞镖旅行 首页"></div>
+        <div class="float float--stamp"><b>掷中</b><span>记一城</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 05 漫听（只介绍，不放下载） ============ -->
+<section class="chapter t-tune" id="manting">
+  <div class="wrap">
+    <div class="grid">
+      <div class="copy">
+        <div class="head rv">
+          <span class="appicon"><img src="logo-manting.png" alt=""></span>
+          <span class="eyebrow">用耳朵去旅行</span>
+        </div>
+        <h2 class="rv" style="--d:.06s">听一台，<br><em>记一城</em>。</h2>
+        <p class="lead rv" style="--d:.12s">漫听是一台会旅行的收音机。换一站，就抵达另一座城市：看看那里的样子，知道当地几点，听听当地的电台。听过的地方，一座座记进你的旅程足迹。</p>
+        <ul class="feats rv" style="--d:.18s">
+          <li><h4>往西一站，往东一站</h4><p>顺着时区慢慢走，这里是午后，下一站也许已经入夜。</p></li>
+          <li><h4>旅程足迹</h4><p>在一个地方听满一分钟，它就在地图上亮起来，记进收听护照。</p></li>
+          <li><h4>听歌识曲</h4><p>电台里放到喜欢的歌，当场认出歌名，不需要麦克风。</p></li>
+          <li><h4>睡眠定时</h4><p>听着远方的声音入睡，到点自己停下来。</p></li>
+        </ul>
+      </div>
+
+      <div class="visual rv" style="--d:.1s">
+        <div class="phone"><img src="shot-manting.jpg" alt="漫听 首页"></div>
+        <div class="float float--trip"><i></i><span>加利福尼亚州<small>已记进旅程足迹</small></span></div>
+        <small class="credit">截图照片：<a href="https://commons.wikimedia.org/wiki/File:GoldenGateBridge_BakerBeach_MC.jpg" target="_blank" rel="noopener">Christian Mehlführer</a> · <a href="https://creativecommons.org/licenses/by/3.0" target="_blank" rel="noopener">CC BY 3.0</a></small>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ============ 理念 ============ -->
 <section class="values" id="values">
   <div class="wrap">
@@ -619,7 +742,7 @@ a.store:hover{transform:translateY(-3px);box-shadow:0 18px 30px -18px oklch(25% 
   <div class="wrap">
     <div class="section-head rv">
       <p class="eyebrow">下载</p>
-      <h2 class="h2">三款小工具，装进口袋</h2>
+      <h2 class="h2">小工具，装进口袋</h2>
       <p>一起爱记，从今天开始。</p>
     </div>
     <div class="dl-grid">
@@ -638,6 +761,10 @@ a.store:hover{transform:translateY(-3px);box-shadow:0 18px 30px -18px oklch(25% 
       <a class="store" href="https://apps.apple.com/app/id6835670304" target="_blank" rel="noopener"><span class="si si--ios"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 12.6c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9-.7 0-1.8-.8-3-.8-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.2.9-1.3 1.3-2.5 1.3-2.6 0 0-2.500-1-2.500-3.900zM14.100 5.700c.6-.8 1.100-1.800.9-2.900-.9 0-2 .6-2.700 1.400-.6.700-1.100 1.800-1 2.800 1 .1 2-.5 2.800-1.300z"/></svg></span><span class="st"><b>App Store 下载</b><small>iOS 专属纯净体验</small></span><span class="go go--dark">获取</span></a>
       <a class="store" href="https://ld.jimaosuanpi.cn/ajgsc/ajgsc.apk" rel="noopener"><span class="si si--and"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 10a6 6 0 0112 0z"/><circle cx="9.500" cy="7.200" r=".9" fill="var(--tile)"/><circle cx="14.500" cy="7.200" r=".9" fill="var(--tile)"/><path d="M8.500 3.300L7.400 1.800M15.500 3.300l1.100-1.500" stroke="currentColor" stroke-width="1.300" stroke-linecap="round" fill="none"/><rect x="6" y="11" width="12" height="7.500" rx="1.600"/><rect x="3" y="11" width="2.200" height="6" rx="1.100"/><rect x="18.800" y="11" width="2.200" height="6" rx="1.100"/><rect x="8.800" y="17" width="2.200" height="5" rx="1.100"/><rect x="13" y="17" width="2.200" height="5" rx="1.100"/></svg></span><span class="st"><b>Android 下载</b><small>官方安装包</small></span><span class="go go--green">下载</span></a>
     </article>
+    <article class="dl-card dl-card--wide rv">
+      <div class="dl-head"><span class="appicon"><img src="logo-feibiao.png" alt=""></span><div><h3>飞镖旅行</h3><p>掷一镖，记一城</p></div></div>
+      <div class="store is-soon"><span class="si si--ios"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 12.6c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9-.7 0-1.8-.8-3-.8-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.2.9-1.3 1.3-2.5 1.3-2.6 0 0-2.500-1-2.500-3.900zM14.100 5.700c.6-.8 1.100-1.800.9-2.900-.9 0-2 .6-2.700 1.400-.6.700-1.100 1.800-1 2.800 1 .1 2-.5 2.800-1.300z"/></svg></span><span class="st"><b>App Store</b><small>正在等待上架</small></span><span class="go go--off">即将上架</span></div>
+    </article>
     </div>
   </div>
 </section>
@@ -650,7 +777,7 @@ a.store:hover{transform:translateY(-3px);box-shadow:0 18px 30px -18px oklch(25% 
     <div class="cols">
       <div class="about">
         <a class="brand" href="#top" aria-label="一起爱记 YQAJ"><img src="yqaj-logo-lockup.svg" alt="一起爱记 YQAJ"></a>
-        <p>一个认真记录生活的小工具集。记生活，记单词，记古诗。</p>
+        <p>一个认真记录生活的小工具集。记生活，记单词，记古诗，记远方。</p>
       </div>
       <div>
         <h6>产品</h6>
@@ -658,6 +785,8 @@ a.store:hover{transform:translateY(-3px);box-shadow:0 18px 30px -18px oklch(25% 
           <li><a href="#jmsp">鸡毛蒜皮</a></li>
           <li><a href="#cicibuwang">词词不忘</a></li>
           <li><a href="#shici">爱记古诗词</a></li>
+          <li><a href="#feibiao">飞镖旅行</a></li>
+          <li><a href="#manting">漫听</a></li>
         </ul>
       </div>
       <div>
@@ -703,8 +832,9 @@ a.store:hover{transform:translateY(-3px);box-shadow:0 18px 30px -18px oklch(25% 
   var stage=document.getElementById('stage');if(!stage)return;
   var ph=[].slice.call(stage.querySelectorAll('.phone'));
   var links=[].slice.call(document.querySelectorAll('.hero-apps a[data-app]'));
-  var pos=['l','c','r'];                 // 当前每部手机所处位置
-  var names=['鸡毛蒜皮','词词不忘','爱记古诗词'];
+  var order=['ll','l','c','r','rr'];     // 从左到右的五个位置
+  var pos=[];                            // 当前每部手机所处位置
+  var names=['鸡毛蒜皮','词词不忘','爱记古诗词','飞镖旅行','漫听'];
   var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches;
   function apply(wrapIdx){
     ph.forEach(function(el,i){
@@ -721,14 +851,15 @@ a.store:hover{transform:translateY(-3px);box-shadow:0 18px 30px -18px oklch(25% 
   }
   function initPos(){ph.forEach(function(el,i){pos[i]=el.dataset.pos})}
   function step(dir){ // dir=1：右边的来到中间
-    var wrap=-1;
+    var wrap=-1,n=order.length;
     var np=pos.map(function(p,i){
-      if(dir>0){if(p==='r'){return 'c'}if(p==='c'){return 'l'}wrap=i;return 'r'}
-      if(p==='l'){return 'c'}if(p==='c'){return 'r'}wrap=i;return 'l'
+      var k=order.indexOf(p)-dir;
+      if(k<0||k>=n){wrap=i;k=(k+n)%n}   // 从一头绕到另一头
+      return order[k];
     });
     pos=np;apply(wrap);
   }
-  function bring(i){ if(pos[i]==='r')step(1);else if(pos[i]==='l')step(-1) }
+  function bring(i){ var k=order.indexOf(pos[i])-2; for(;k>0;k--)step(1); for(;k<0;k++)step(-1) }
   initPos();
   var timer=null,paused=false,visible=true;
   function start(){stop();if(reduce)return;timer=setInterval(function(){if(!paused&&visible&&!document.hidden)step(1)},6500)}
